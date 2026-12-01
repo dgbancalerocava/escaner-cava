@@ -419,3 +419,12 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-11-27,PAYX,Paychex,sp500/nasdaq100,D,recuperación del nivel barrido con volumen (sin R/R),False,118.13,109.6522,125.1752,136.5305,2.17,37.9,True,4,2026-09-03,False,,2
 2026-11-27,SO,Southern Company,sp500,W,ruptura de directriz (sin R/R),False,95.04,80.1461,97.6476,103.3052,0.55,0.8,True,1,2026-07-10,False,,1
 2026-11-26,SAB.MC,Banco Sabadell,ibex35,D,recuperación del nivel barrido con volumen,True,3.483,3.3685,3.797,4.085,5.26,65.3,True,3,2026-11-11,False,,1
+2026-11-30,AON,Aon plc,sp500,D,ruptura de directriz,True,342.36,325.0087,350.47,411.389,3.98,27.9,False,1,2026-11-05,False,,1
+2026-11-30,XYZ,"Block, Inc.",sp500,W,recuperación del nivel barrido con volumen + ruptura de directriz (sin R/R),False,77.04,67.7237,89.395,114.545,4.03,49.1,True,3,2026-11-13,False,,0
+2026-11-30,CRL,Charles River Laboratories,sp500,D,ruptura de directriz,True,346.64,306.6171,379.63,508.62,4.05,49.2,False,3,2026-10-29,False,,1
+2026-11-30,HPE,Hewlett Packard Enterprise,sp500,W,recuperación del nivel barrido con volumen (sin R/R),False,44.65,35.099,73.56,98.9936,5.69,65.4,True,4,2026-10-09,False,,1
+2026-11-30,TTWO,Take-Two Interactive,sp500/nasdaq100,W,ruptura de directriz (sin R/R),False,237.61,178.9757,265.94,295.77,0.99,16.0,False,2,2026-07-10,False,,1
+2026-11-30,WAB,Wabtec,sp500,W,ruptura de directriz,True,293.12,263.8033,307.6328,425.0926,4.5,43.5,False,2,2026-11-13,False,,1
+2026-11-30,WST,West Pharmaceutical Services,sp500,D,recuperación del nivel barrido con volumen,True,370.77,359.451,437.9941,475.5211,9.25,51.0,True,2,2026-10-29,False,,2
+2026-11-30,ZS,Zscaler,nasdaq100,D,ruptura de directriz (sin R/R),False,260.46,176.5526,267.871,328.441,0.81,33.1,False,3,2026-10-27,False,,1
+2026-12-01,NOD.OL,Nordic Semiconductor,europe_tech,W,recuperación del nivel barrido con volumen,True,174.9,156.5229,211.0,269.6,5.15,59.8,True,3,2026-05-29,False,,1
