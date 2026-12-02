@@ -428,3 +428,18 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-11-30,WST,West Pharmaceutical Services,sp500,D,recuperación del nivel barrido con volumen,True,370.77,359.451,437.9941,475.5211,9.25,51.0,True,2,2026-10-29,False,,2
 2026-11-30,ZS,Zscaler,nasdaq100,D,ruptura de directriz (sin R/R),False,260.46,176.5526,267.871,328.441,0.81,33.1,False,3,2026-10-27,False,,1
 2026-12-01,NOD.OL,Nordic Semiconductor,europe_tech,W,recuperación del nivel barrido con volumen,True,174.9,156.5229,211.0,269.6,5.15,59.8,True,3,2026-05-29,False,,1
+2026-12-02,BF-B,Brown–Forman,sp500,D,recuperación del nivel barrido con volumen,True,29.265,27.7657,31.64,34.9401,3.79,65.9,True,4,2026-11-05,False,,1
+2026-12-02,CSX,CSX Corporation,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,52.665,48.5762,52.7559,55.9471,0.8,30.0,False,2,2026-10-29,False,,1
+2026-12-02,FDS,FactSet,sp500,D,ruptura de directriz,True,328.74,303.8685,346.7507,433.4689,4.21,42.1,False,2,2026-11-05,False,,0
+2026-12-02,FDX,FedEx,sp500,D,ruptura de directriz (sin R/R),False,324.83,299.1743,332.0,353.94,1.13,31.7,False,2,2026-11-05,False,,1
+2026-12-02,FTV,Fortive,sp500,D,ruptura de directriz (sin R/R),False,67.83,63.4386,68.867,78.6137,2.46,28.3,False,2,2026-11-04,False,,1
+2026-12-02,IR,Ingersoll Rand,sp500,D,ruptura de directriz (sin R/R),False,88.62,77.2631,87.6994,94.7711,0.54,23.7,False,2,2026-11-09,False,,1
+2026-12-02,KMI,Kinder Morgan,sp500,W,ruptura de directriz (sin R/R),False,33.605,29.3535,34.4443,41.9237,1.96,30.8,False,2,2026-10-23,False,,0
+2026-12-02,MCO,Moody's Corporation,sp500,D,ruptura de directriz,True,486.68,462.4165,531.8365,560.2127,3.03,20.2,False,0,2026-11-05,False,,1
+2026-12-02,NDSN,Nordson Corporation,sp500,W,ruptura de directriz,True,336.265,301.7149,338.18,482.1983,4.22,42.1,False,2,2026-10-09,False,,1
+2026-12-02,RVTY,Revvity,sp500,D,ruptura de directriz,True,157.265,141.9752,171.74,213.0255,3.65,49.2,False,2,2026-11-03,False,,1
+2026-12-02,SPGI,S&P Global,sp500,D,ruptura de directriz (sin R/R),False,468.37,434.7945,484.9543,543.1435,2.23,37.1,False,2,2026-11-05,False,,0
+2026-12-02,TKO,TKO Group Holdings,sp500,D,ruptura de directriz (sin R/R),False,203.26,175.9909,201.98,209.4,0.23,0.0,False,1,2026-11-11,False,,1
+2026-12-02,TSN,Tyson Foods,sp500,D,ruptura de directriz,True,62.215,60.7759,65.2056,76.8292,10.16,51.0,False,2,2026-11-20,False,,2
+2026-12-02,VRTX,Vertex Pharmaceuticals,sp500/nasdaq100,D,ruptura de directriz,True,533.365,508.8642,571.75,609.65,3.11,31.6,False,2,2026-11-25,False,,0
+2026-12-02,GRF.MC,Grifols,ibex35,D,recuperación del nivel barrido con volumen,True,9.81,9.4474,11.5671,12.4706,7.34,51.0,True,2,2026-11-16,False,,1
