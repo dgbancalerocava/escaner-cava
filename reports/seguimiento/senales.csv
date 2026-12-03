@@ -443,3 +443,7 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-02,TSN,Tyson Foods,sp500,D,ruptura de directriz,True,62.215,60.7759,65.2056,76.8292,10.16,51.0,False,2,2026-11-20,False,,2
 2026-12-02,VRTX,Vertex Pharmaceuticals,sp500/nasdaq100,D,ruptura de directriz,True,533.365,508.8642,571.75,609.65,3.11,31.6,False,2,2026-11-25,False,,0
 2026-12-02,GRF.MC,Grifols,ibex35,D,recuperación del nivel barrido con volumen,True,9.81,9.4474,11.5671,12.4706,7.34,51.0,True,2,2026-11-16,False,,1
+2026-12-03,KO,Coca-Cola Company (The),sp500,D,recuperación del nivel barrido con volumen,True,94.83,93.171,100.0045,113.7078,11.38,54.0,True,3,2026-11-16,False,,2
+2026-12-03,DG,Dollar General,sp500,D,recuperación del nivel barrido con volumen (sin R/R),False,134.0275,125.5986,144.61,159.2025,2.99,40.9,True,2,2026-11-05,False,,1
+2026-12-03,P,Everpure,sp500,W,ruptura de directriz (sin R/R),False,119.395,80.4181,157.57,208.02,2.27,40.4,False,3,2026-10-16,False,,0
+2026-12-03,GPC,Genuine Parts Company,sp500,D,recuperación del nivel barrido con volumen,True,122.895,115.4754,136.38,163.682,5.5,61.5,True,3,2026-09-11,False,,2
