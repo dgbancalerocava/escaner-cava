@@ -449,3 +449,13 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-03,GPC,Genuine Parts Company,sp500,D,recuperación del nivel barrido con volumen,True,122.895,115.4754,136.38,163.682,5.5,61.5,True,3,2026-09-11,False,,2
 2026-12-03,BR,Broadridge Financial Solutions,sp500,D,recuperación del nivel barrido con volumen,True,178.93,172.6648,196.03,227.7256,7.79,53.0,True,1,2026-11-16,False,,1
 2026-12-03,SOLV,Solventum,sp500,D,recuperación del nivel barrido con volumen,True,85.5,82.8462,93.1,101.79,6.14,56.0,True,2,2026-11-06,False,,1
+2026-12-04,AFL,Aflac,sp500,D,recuperación del nivel barrido con volumen,True,123.9,120.5513,130.5633,142.2388,5.48,66.4,True,3,2026-11-05,False,,2
+2026-12-04,AIZ,Assurant,sp500,D,ruptura de directriz,True,315.97,306.9738,330.0,377.86,6.88,51.0,False,2,2026-11-30,False,,0
+2026-12-04,CAH,Cardinal Health,sp500,D,recuperación del nivel barrido con volumen,True,270.11,261.3728,286.29,333.0926,7.21,59.0,True,3,2026-11-05,False,,2
+2026-12-04,HII,Huntington Ingalls Industries,sp500,W,ruptura de directriz (sin R/R),False,315.12,248.2228,453.7483,555.2476,3.59,25.9,False,1,2026-03-06,False,,1
+2026-12-04,KMB,Kimberly-Clark,sp500,D,ruptura de directriz (sin R/R),False,109.77,102.7996,111.5909,122.1955,1.78,26.9,False,1,2026-11-09,False,,1
+2026-12-04,KHC,Kraft Heinz,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,25.54,24.0543,26.2705,29.0954,2.39,38.0,False,2,2026-11-27,False,,0
+2026-12-04,PPL,PPL Corporation,sp500,D,ruptura de directriz (sin R/R),False,35.82,34.4351,36.51,39.52,2.67,18.4,False,0,2026-11-06,False,,1
+2026-12-04,O,Realty Income,sp500,W,ruptura de directriz (sin R/R),False,60.25,52.0976,65.6332,71.9875,1.44,10.2,False,1,2026-07-17,False,,1
+2026-12-04,STE,Steris,sp500,D,ruptura de directriz,True,260.36,251.4149,266.6756,316.7612,6.31,51.0,False,2,2026-11-16,False,,2
+2026-12-04,YUM,Yum! Brands,sp500,W,ruptura de directriz (sin R/R),False,168.6,131.523,168.5268,184.6295,0.43,0.2,False,1,2026-07-10,False,,1
