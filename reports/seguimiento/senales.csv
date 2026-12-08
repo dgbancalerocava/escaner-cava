@@ -459,3 +459,7 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-04,O,Realty Income,sp500,W,ruptura de directriz (sin R/R),False,60.25,52.0976,65.6332,71.9875,1.44,10.2,False,1,2026-07-17,False,,1
 2026-12-04,STE,Steris,sp500,D,ruptura de directriz,True,260.36,251.4149,266.6756,316.7612,6.31,51.0,False,2,2026-11-16,False,,2
 2026-12-04,YUM,Yum! Brands,sp500,W,ruptura de directriz (sin R/R),False,168.6,131.523,168.5268,184.6295,0.43,0.2,False,1,2026-07-10,False,,1
+2026-12-07,ABT,Abbott Laboratories,sp500,D,ruptura de directriz,True,106.47,99.6423,117.07,130.3662,3.5,35.5,False,1,2026-11-05,False,,1
+2026-12-07,AZO,AutoZone,sp500,D,recuperación del nivel barrido con volumen,True,3237.0601,3095.5456,3426.1299,3811.4199,4.06,59.3,True,3,2026-11-25,False,,1
+2026-12-07,TKO,TKO Group Holdings,sp500,W,ruptura de directriz (sin R/R),False,210.28,166.7821,224.234,296.0554,1.97,22.9,False,1,2026-02-27,False,,1
+2026-12-07,UDR,"UDR, Inc.",sp500,D,ruptura de directriz (sin R/R),False,37.14,35.0891,37.6994,40.1206,1.45,28.3,False,2,2026-11-05,False,,1
