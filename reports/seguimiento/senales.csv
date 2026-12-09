@@ -463,3 +463,5 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-07,AZO,AutoZone,sp500,D,recuperación del nivel barrido con volumen,True,3237.0601,3095.5456,3426.1299,3811.4199,4.06,59.3,True,3,2026-11-25,False,,1
 2026-12-07,TKO,TKO Group Holdings,sp500,W,ruptura de directriz (sin R/R),False,210.28,166.7821,224.234,296.0554,1.97,22.9,False,1,2026-02-27,False,,1
 2026-12-07,UDR,"UDR, Inc.",sp500,D,ruptura de directriz (sin R/R),False,37.14,35.0891,37.6994,40.1206,1.45,28.3,False,2,2026-11-05,False,,1
+2026-12-08,VRSK,Verisk Analytics,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,210.9,191.8955,216.42,248.58,1.98,35.9,False,2,2026-11-05,False,,1
+2026-12-07,MTS.MC,ArcelorMittal,ibex35,W,ruptura de directriz (sin R/R),False,57.04,48.8925,68.3472,98.3601,5.07,49.4,False,3,2026-09-11,False,,0
