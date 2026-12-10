@@ -465,3 +465,8 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-07,UDR,"UDR, Inc.",sp500,D,ruptura de directriz (sin R/R),False,37.14,35.0891,37.6994,40.1206,1.45,28.3,False,2,2026-11-05,False,,1
 2026-12-08,VRSK,Verisk Analytics,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,210.9,191.8955,216.42,248.58,1.98,35.9,False,2,2026-11-05,False,,1
 2026-12-07,MTS.MC,ArcelorMittal,ibex35,W,ruptura de directriz (sin R/R),False,57.04,48.8925,68.3472,98.3601,5.07,49.4,False,3,2026-09-11,False,,0
+2026-12-09,AOS,A. O. Smith,sp500,D,ruptura de directriz,True,65.47,63.8301,68.25,78.2765,7.81,43.0,False,1,2026-12-04,False,,0
+2026-12-09,EFX,Equifax,sp500,D,recuperación del nivel barrido con volumen,True,180.27,170.1432,196.3961,231.5061,5.06,56.3,True,2,2026-11-05,False,,2
+2026-12-09,EVRG,Evergy,sp500,D,recuperación del nivel barrido con volumen,True,85.46,84.3341,89.08,97.2847,10.5,51.0,True,2,2026-12-04,False,,2
+2026-12-09,LUV,Southwest Airlines,sp500,D,recuperación del nivel barrido con volumen,True,42.84,41.4124,47.7,52.1252,6.5,61.0,True,2,2026-12-04,False,,1
+2026-12-10,IDR.MC,Indra,ibex35,W,ruptura de directriz (sin R/R),False,67.5,47.9337,66.0,99.4403,1.63,22.2,False,3,2026-08-14,False,,0
