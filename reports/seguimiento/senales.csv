@@ -473,3 +473,6 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-10,KHC,Kraft Heinz,sp500/nasdaq100,D,recuperación del nivel barrido con volumen,True,25.0,23.9853,26.3,29.062,4.0,51.0,True,2,2026-12-07,False,,1
 2026-12-10,UHS,Universal Health Services,sp500,D,recuperación del nivel barrido con volumen,True,178.3,171.0316,204.5304,232.3301,7.43,56.0,True,2,2026-11-05,False,,2
 2026-12-11,IAG.MC,IAG,ibex35,W,ruptura de directriz (sin R/R),False,5.602,4.594,5.6624,8.2006,2.58,10.9,False,1,2026-06-26,False,,1
+2026-12-11,MRSH,Marsh McLennan,sp500,D,recuperación del nivel barrido con volumen,True,210.65,205.3462,219.9,260.1397,9.33,51.0,True,2,2026-12-04,False,,2
+2026-12-11,WTW,Willis Towers Watson,sp500,D,recuperación del nivel barrido con volumen,True,350.25,340.6841,361.84,421.26,7.42,51.0,True,2,2026-12-04,False,,2
+2026-12-11,INDA,India,etfs,D,ruptura de directriz,True,53.31,52.1695,53.47,60.44,6.25,51.0,False,2,2026-11-30,False,,3
