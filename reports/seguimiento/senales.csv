@@ -480,3 +480,6 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-15,VTRS,Viatris,sp500,D,recuperación del nivel barrido con volumen,True,19.5,18.9934,21.0704,24.535,9.94,54.0,True,3,2026-11-12,False,,3
 2026-12-15,SOP.PA,Sopra Steria,europe_tech,D,ruptura de directriz,True,194.1,185.821,210.4,242.7,5.87,60.4,False,2,2026-12-07,False,,-1
 2026-12-14,DHR,Danaher Corporation,sp500,D,recuperación del nivel barrido con volumen,True,223.59,219.2312,238.46,292.9232,15.91,51.0,True,2,2026-10-30,True,,4
+2026-12-15,ACGL,Arch Capital Group,sp500,D,recuperación del nivel barrido con volumen,True,98.82,98.1019,113.63,120.0,29.49,51.0,True,2,2026-11-05,False,,3
+2026-12-15,AJG,Arthur J. Gallagher & Co.,sp500,D,recuperación del nivel barrido con volumen,True,275.42,268.8645,297.22,348.7588,11.19,51.0,True,2,2026-12-07,False,,2
+2026-12-15,CPAY,Corpay,sp500,D,recuperación del nivel barrido con volumen,True,432.73,425.0197,479.53,583.79,19.59,51.0,True,2,2026-11-05,False,,3
