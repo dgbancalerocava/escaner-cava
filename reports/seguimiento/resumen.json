@@ -1,62 +1,62 @@
 {
  "global": {
   "fija": {
-   "n": 186,
-   "acierto_pct": 5.9,
-   "R_medio": -0.75,
-   "R_total": -140.1,
+   "n": 195,
+   "acierto_pct": 5.6,
+   "R_medio": -0.77,
+   "R_total": -149.2,
    "ganancia_media_R": 4.53,
-   "perdida_media_R": -1.09,
-   "profit_factor": 0.26,
-   "max_drawdown_R": -139.1
+   "perdida_media_R": -1.08,
+   "profit_factor": 0.25,
+   "max_drawdown_R": -148.2
   },
   "gestionada": {
-   "n": 224,
-   "acierto_pct": 24.6,
-   "R_medio": -0.17,
-   "R_total": -38.7,
-   "ganancia_media_R": 1.55,
+   "n": 233,
+   "acierto_pct": 25.8,
+   "R_medio": -0.16,
+   "R_total": -37.5,
+   "ganancia_media_R": 1.49,
    "perdida_media_R": -0.73,
-   "profit_factor": 0.69,
-   "max_drawdown_R": -41.0
+   "profit_factor": 0.7,
+   "max_drawdown_R": -43.1
   },
   "seguimiento": {
-   "n": 235,
-   "acierto_pct": 24.3,
-   "R_medio": -0.18,
-   "R_total": -42.2,
-   "ganancia_media_R": 2.21,
-   "perdida_media_R": -0.94,
-   "profit_factor": 0.75,
-   "max_drawdown_R": -56.9
+   "n": 240,
+   "acierto_pct": 24.2,
+   "R_medio": -0.19,
+   "R_total": -44.7,
+   "ganancia_media_R": 2.2,
+   "perdida_media_R": -0.95,
+   "profit_factor": 0.74,
+   "max_drawdown_R": -57.6
   },
-  "abiertas": 91,
-  "anuladas": 4,
-  "pendientes": 6
+  "abiertas": 87,
+  "anuladas": 5,
+  "pendientes": 22
  },
  "grupos": {
   "Mercado": {
    "EEUU": {
-    "n": 156,
-    "acierto_pct": 5.1,
-    "R_medio": -0.79,
-    "R_total": -123.3,
+    "n": 161,
+    "acierto_pct": 5.0,
+    "R_medio": -0.8,
+    "R_total": -128.4,
     "ganancia_media_R": 4.56,
     "perdida_media_R": -1.08,
-    "profit_factor": 0.23,
-    "max_drawdown_R": -122.3,
+    "profit_factor": 0.22,
+    "max_drawdown_R": -127.4,
     "R_medio_ges": -0.24
    },
    "ETFs": {
-    "n": 13,
+    "n": 16,
     "acierto_pct": 0.0,
-    "R_medio": -1.21,
-    "R_total": -15.8,
+    "R_medio": -1.17,
+    "R_total": -18.8,
     "ganancia_media_R": 0.0,
-    "perdida_media_R": -1.21,
+    "perdida_media_R": -1.17,
     "profit_factor": 0.0,
-    "max_drawdown_R": -13.3,
-    "R_medio_ges": -0.97
+    "max_drawdown_R": -16.3,
+    "R_medio_ges": -0.86
    },
    "España": {
     "n": 13,
@@ -70,98 +70,98 @@
     "R_medio_ges": -0.56
    },
    "Europa tech": {
-    "n": 4,
-    "acierto_pct": 25.0,
-    "R_medio": -0.02,
-    "R_total": -0.1,
+    "n": 5,
+    "acierto_pct": 20.0,
+    "R_medio": -0.22,
+    "R_total": -1.1,
     "ganancia_media_R": 2.91,
     "perdida_media_R": -1.0,
-    "profit_factor": 0.97,
-    "max_drawdown_R": -2.0,
-    "R_medio_ges": 0.48
+    "profit_factor": 0.73,
+    "max_drawdown_R": -3.0,
+    "R_medio_ges": 0.58
    }
   },
   "Marco": {
    "D": {
-    "n": 163,
-    "acierto_pct": 6.7,
-    "R_medio": -0.72,
-    "R_total": -116.9,
+    "n": 170,
+    "acierto_pct": 6.5,
+    "R_medio": -0.73,
+    "R_total": -124.0,
     "ganancia_media_R": 4.53,
-    "perdida_media_R": -1.1,
-    "profit_factor": 0.3,
-    "max_drawdown_R": -115.9,
-    "R_medio_ges": -0.24
+    "perdida_media_R": -1.09,
+    "profit_factor": 0.29,
+    "max_drawdown_R": -123.0,
+    "R_medio_ges": -0.23
    },
    "W": {
-    "n": 23,
+    "n": 25,
     "acierto_pct": 0.0,
     "R_medio": -1.01,
-    "R_total": -23.3,
+    "R_total": -25.3,
     "ganancia_media_R": 0.0,
     "perdida_media_R": -1.01,
     "profit_factor": 0.0,
-    "max_drawdown_R": -22.3,
-    "R_medio_ges": -0.7
+    "max_drawdown_R": -24.3,
+    "R_medio_ges": -0.69
    }
   },
   "Disparo": {
    "recuperación del nivel barrido con volumen": {
-    "n": 113,
-    "acierto_pct": 6.2,
-    "R_medio": -0.77,
-    "R_total": -86.6,
+    "n": 118,
+    "acierto_pct": 5.9,
+    "R_medio": -0.78,
+    "R_total": -91.7,
     "ganancia_media_R": 4.71,
-    "perdida_media_R": -1.13,
-    "profit_factor": 0.28,
-    "max_drawdown_R": -85.6,
-    "R_medio_ges": -0.31
+    "perdida_media_R": -1.12,
+    "profit_factor": 0.26,
+    "max_drawdown_R": -90.6,
+    "R_medio_ges": -0.28
    },
    "recuperación del nivel barrido con volumen + ruptura de directriz": {
-    "n": 6,
+    "n": 7,
     "acierto_pct": 0.0,
     "R_medio": -1.03,
-    "R_total": -6.2,
+    "R_total": -7.2,
     "ganancia_media_R": 0.0,
     "perdida_media_R": -1.03,
     "profit_factor": 0.0,
-    "max_drawdown_R": -5.2,
-    "R_medio_ges": 0.08
+    "max_drawdown_R": -6.2,
+    "R_medio_ges": -0.08
    },
    "ruptura de directriz": {
-    "n": 67,
-    "acierto_pct": 6.0,
-    "R_medio": -0.71,
-    "R_total": -47.4,
+    "n": 70,
+    "acierto_pct": 5.7,
+    "R_medio": -0.72,
+    "R_total": -50.4,
     "ganancia_media_R": 4.23,
     "perdida_media_R": -1.02,
-    "profit_factor": 0.26,
-    "max_drawdown_R": -46.4,
-    "R_medio_ges": -0.33
+    "profit_factor": 0.25,
+    "max_drawdown_R": -49.4,
+    "R_medio_ges": -0.31
    }
   },
   "Puntuación": {
    "50-69": {
-    "n": 122,
-    "acierto_pct": 4.1,
+    "n": 127,
+    "acierto_pct": 3.9,
     "R_medio": -0.86,
-    "R_total": -104.3,
+    "R_total": -109.4,
     "ganancia_media_R": 5.12,
     "perdida_media_R": -1.11,
-    "profit_factor": 0.2,
-    "max_drawdown_R": -103.3,
-    "R_medio_ges": -0.37
+    "profit_factor": 0.19,
+    "max_drawdown_R": -108.4,
+    "R_medio_ges": -0.36
    },
    "<50": {
-    "n": 57,
-    "acierto_pct": 10.5,
-    "R_medio": -0.5,
-    "R_total": -28.6,
+    "n": 61,
+    "acierto_pct": 9.8,
+    "R_medio": -0.54,
+    "R_total": -32.6,
     "ganancia_media_R": 4.04,
-    "perdida_media_R": -1.04,
-    "profit_factor": 0.46,
-    "max_drawdown_R": -27.9,
-    "R_medio_ges": -0.2
+    "perdida_media_R": -1.03,
+    "profit_factor": 0.43,
+    "max_drawdown_R": -33.7,
+    "R_medio_ges": -0.18
    },
    "≥70": {
     "n": 7,
@@ -172,57 +172,57 @@
     "perdida_media_R": -1.03,
     "profit_factor": 0.0,
     "max_drawdown_R": -6.2,
-    "R_medio_ges": 0.1
+    "R_medio_ges": -0.03
    }
   },
   "Volumen en la trampa": {
    "con volumen": {
-    "n": 123,
-    "acierto_pct": 5.7,
-    "R_medio": -0.79,
-    "R_total": -96.8,
+    "n": 129,
+    "acierto_pct": 5.4,
+    "R_medio": -0.8,
+    "R_total": -102.8,
     "ganancia_media_R": 4.71,
-    "perdida_media_R": -1.12,
-    "profit_factor": 0.25,
-    "max_drawdown_R": -95.8,
-    "R_medio_ges": -0.29
+    "perdida_media_R": -1.11,
+    "profit_factor": 0.24,
+    "max_drawdown_R": -101.8,
+    "R_medio_ges": -0.28
    },
    "sin volumen": {
-    "n": 63,
-    "acierto_pct": 6.3,
-    "R_medio": -0.69,
-    "R_total": -43.4,
+    "n": 66,
+    "acierto_pct": 6.1,
+    "R_medio": -0.7,
+    "R_total": -46.4,
     "ganancia_media_R": 4.23,
     "perdida_media_R": -1.02,
-    "profit_factor": 0.28,
-    "max_drawdown_R": -42.4,
-    "R_medio_ges": -0.33
+    "profit_factor": 0.27,
+    "max_drawdown_R": -45.4,
+    "R_medio_ges": -0.3
    }
   },
   "Año": {
    "2026": {
-    "n": 186,
-    "acierto_pct": 5.9,
-    "R_medio": -0.75,
-    "R_total": -140.1,
+    "n": 195,
+    "acierto_pct": 5.6,
+    "R_medio": -0.77,
+    "R_total": -149.2,
     "ganancia_media_R": 4.53,
-    "perdida_media_R": -1.09,
-    "profit_factor": 0.26,
-    "max_drawdown_R": -139.1,
-    "R_medio_ges": -0.3
+    "perdida_media_R": -1.08,
+    "profit_factor": 0.25,
+    "max_drawdown_R": -148.2,
+    "R_medio_ges": -0.29
    }
   },
   "Selección diaria": {
    "resto": {
-    "n": 183,
-    "acierto_pct": 6.0,
-    "R_medio": -0.75,
-    "R_total": -136.6,
+    "n": 192,
+    "acierto_pct": 5.7,
+    "R_medio": -0.76,
+    "R_total": -145.7,
     "ganancia_media_R": 4.53,
     "perdida_media_R": -1.08,
-    "profit_factor": 0.27,
-    "max_drawdown_R": -135.6,
-    "R_medio_ges": -0.29
+    "profit_factor": 0.26,
+    "max_drawdown_R": -144.7,
+    "R_medio_ges": -0.28
    },
    "⭐ seleccionadas": {
     "n": 3,
@@ -249,37 +249,37 @@
     "R_medio_ges": -1.0
    },
    "0": {
-    "n": 18,
+    "n": 19,
     "acierto_pct": 0.0,
     "R_medio": -1.0,
-    "R_total": -18.0,
+    "R_total": -19.0,
     "ganancia_media_R": 0.0,
     "perdida_media_R": -1.0,
     "profit_factor": 0.0,
-    "max_drawdown_R": -17.0,
-    "R_medio_ges": -0.73
+    "max_drawdown_R": -18.0,
+    "R_medio_ges": -0.64
    },
    "1": {
-    "n": 72,
-    "acierto_pct": 6.9,
-    "R_medio": -0.81,
-    "R_total": -58.3,
+    "n": 76,
+    "acierto_pct": 6.6,
+    "R_medio": -0.82,
+    "R_total": -62.4,
     "ganancia_media_R": 3.38,
     "perdida_media_R": -1.12,
-    "profit_factor": 0.22,
-    "max_drawdown_R": -57.3,
+    "profit_factor": 0.21,
+    "max_drawdown_R": -61.4,
     "R_medio_ges": -0.21
    },
    "2": {
-    "n": 63,
-    "acierto_pct": 7.9,
-    "R_medio": -0.52,
-    "R_total": -33.1,
+    "n": 67,
+    "acierto_pct": 7.5,
+    "R_medio": -0.55,
+    "R_total": -37.1,
     "ganancia_media_R": 5.14,
     "perdida_media_R": -1.01,
-    "profit_factor": 0.44,
-    "max_drawdown_R": -33.6,
-    "R_medio_ges": -0.27
+    "profit_factor": 0.41,
+    "max_drawdown_R": -37.7,
+    "R_medio_ges": -0.25
    },
    "3": {
     "n": 29,
@@ -289,7 +289,7 @@
     "ganancia_media_R": 7.31,
     "perdida_media_R": -1.2,
     "profit_factor": 0.22,
-    "max_drawdown_R": -28.1,
+    "max_drawdown_R": -29.5,
     "R_medio_ges": -0.27
    },
    "≥4 ⭐": {
@@ -306,24 +306,24 @@
   },
   "Filtro R/R": {
    "descartada (R/R bajo)": {
-    "n": 94,
-    "acierto_pct": 13.8,
-    "R_medio": -0.75,
-    "R_total": -70.4,
-    "ganancia_media_R": 0.96,
+    "n": 99,
+    "acierto_pct": 13.1,
+    "R_medio": -0.76,
+    "R_total": -75.0,
+    "ganancia_media_R": 0.99,
     "perdida_media_R": -1.02,
     "profit_factor": 0.15,
-    "max_drawdown_R": -69.2
+    "max_drawdown_R": -73.9
    },
    "pasa (R/R ≥ mínimo)": {
-    "n": 186,
-    "acierto_pct": 5.9,
-    "R_medio": -0.75,
-    "R_total": -140.1,
+    "n": 195,
+    "acierto_pct": 5.6,
+    "R_medio": -0.77,
+    "R_total": -149.2,
     "ganancia_media_R": 4.53,
-    "perdida_media_R": -1.09,
-    "profit_factor": 0.26,
-    "max_drawdown_R": -148.8
+    "perdida_media_R": -1.08,
+    "profit_factor": 0.25,
+    "max_drawdown_R": -157.8
    }
   }
  },
@@ -335,8 +335,8 @@
    "entrada": 403.53,
    "stop": "384.896",
    "objetivo2": "515.23",
-   "fija_R": 1.57,
-   "ges_R": 1.57
+   "fija_R": 3.17,
+   "ges_R": 3.17
   },
   {
    "fecha": "2026-10-05",
@@ -345,8 +345,8 @@
    "entrada": 277.99,
    "stop": "266.1116",
    "objetivo2": "320.1608",
-   "fija_R": 1.36,
-   "ges_R": 1.36
+   "fija_R": 1.75,
+   "ges_R": 1.0
   },
   {
    "fecha": "2026-10-05",
@@ -355,7 +355,7 @@
    "entrada": 192.75,
    "stop": "182.3425",
    "objetivo2": "229.5746",
-   "fija_R": 0.08,
+   "fija_R": 0.64,
    "ges_R": 0.0
   },
   {
@@ -365,7 +365,7 @@
    "entrada": 274.54,
    "stop": "248.9829",
    "objetivo2": "376.2312",
-   "fija_R": 0.66,
+   "fija_R": 0.81,
    "ges_R": 1.0
   },
   {
@@ -385,8 +385,8 @@
    "entrada": 562.65,
    "stop": "542.9926",
    "objetivo2": "682.8974",
-   "fija_R": 3.93,
-   "ges_R": 3.93
+   "fija_R": 4.23,
+   "ges_R": 4.23
   },
   {
    "fecha": "2026-10-05",
@@ -395,7 +395,7 @@
    "entrada": 42.4,
    "stop": "41.1206",
    "objetivo2": "50.1229",
-   "fija_R": 0.86,
+   "fija_R": 0.5,
    "ges_R": 0.0
   },
   {
@@ -405,8 +405,8 @@
    "entrada": 86.25,
    "stop": "84.824",
    "objetivo2": "103.439",
-   "fija_R": 4.96,
-   "ges_R": 4.96
+   "fija_R": 4.58,
+   "ges_R": 4.58
   },
   {
    "fecha": "2026-10-06",
@@ -415,8 +415,8 @@
    "entrada": 22.46,
    "stop": "21.2341",
    "objetivo2": "29.3083",
-   "fija_R": 1.27,
-   "ges_R": 1.27
+   "fija_R": 1.26,
+   "ges_R": 1.0
   },
   {
    "fecha": "2026-10-06",
@@ -425,7 +425,7 @@
    "entrada": 489.04,
    "stop": "448.9976",
    "objetivo2": "616.5917",
-   "fija_R": -0.03,
+   "fija_R": 0.08,
    "ges_R": 0.0
   },
   {
@@ -435,7 +435,7 @@
    "entrada": 315.99,
    "stop": "293.0385",
    "objetivo2": "389.9353",
-   "fija_R": 1.62,
+   "fija_R": 1.45,
    "ges_R": 0.74
   },
   {
@@ -445,7 +445,7 @@
    "entrada": 97.2,
    "stop": "90.7787",
    "objetivo2": "130.6",
-   "fija_R": 0.49,
+   "fija_R": 0.25,
    "ges_R": 0.44
   },
   {
@@ -455,7 +455,7 @@
    "entrada": 225.17,
    "stop": "216.6342",
    "objetivo2": "278.4458",
-   "fija_R": 1.43,
+   "fija_R": 1.4,
    "ges_R": 1.0
   },
   {
@@ -465,7 +465,7 @@
    "entrada": 87.02,
    "stop": "82.9051",
    "objetivo2": "125.6846",
-   "fija_R": 0.96,
+   "fija_R": 1.56,
    "ges_R": 1.0
   },
   {
@@ -475,8 +475,8 @@
    "entrada": 237.79,
    "stop": "212.7382",
    "objetivo2": "361.9804",
-   "fija_R": 1.04,
-   "ges_R": 1.04
+   "fija_R": 1.06,
+   "ges_R": 1.06
   },
   {
    "fecha": "2026-10-08",
@@ -485,8 +485,8 @@
    "entrada": 277.25,
    "stop": "258.8205",
    "objetivo2": "330.1255",
-   "fija_R": 1.94,
-   "ges_R": 1.94
+   "fija_R": 1.6,
+   "ges_R": 1.6
   },
   {
    "fecha": "2026-10-08",
@@ -495,7 +495,7 @@
    "entrada": 59.7,
    "stop": "54.0804",
    "objetivo2": "83.2561",
-   "fija_R": -0.09,
+   "fija_R": -0.28,
    "ges_R": 1.0
   },
   {
@@ -505,8 +505,8 @@
    "entrada": 118.67,
    "stop": "108.7022",
    "objetivo2": "167.79",
-   "fija_R": 2.38,
-   "ges_R": 2.38
+   "fija_R": 2.89,
+   "ges_R": 2.89
   },
   {
    "fecha": "2026-10-08",
@@ -515,14 +515,14 @@
    "entrada": 449.54,
    "stop": "372.1885",
    "objetivo2": "620.6662",
-   "fija_R": -0.42,
-   "ges_R": -0.42
+   "fija_R": -0.26,
+   "ges_R": -0.26
   },
   {
    "fecha": "2026-10-08",
    "ticker": "ICE",
    "marco": "D",
-   "entrada": 155.59,
+   "entrada": 155.13,
    "stop": "146.6512",
    "objetivo2": "190.2279",
    "fija_R": 2.22,
@@ -535,8 +535,8 @@
    "entrada": 312.78,
    "stop": "301.0144",
    "objetivo2": "396.4003",
-   "fija_R": 5.2,
-   "ges_R": 5.2
+   "fija_R": 5.87,
+   "ges_R": 5.87
   },
   {
    "fecha": "2026-10-08",
@@ -545,8 +545,8 @@
    "entrada": 1152.16,
    "stop": "1122.4906",
    "objetivo2": "1558.1066",
-   "fija_R": 6.58,
-   "ges_R": 6.58
+   "fija_R": 5.83,
+   "ges_R": 5.83
   },
   {
    "fecha": "2026-10-08",
@@ -555,8 +555,8 @@
    "entrada": 88.11,
    "stop": "85.0096",
    "objetivo2": "124.9787",
-   "fija_R": 2.34,
-   "ges_R": 2.34
+   "fija_R": 3.08,
+   "ges_R": 3.08
   },
   {
    "fecha": "2026-10-08",
@@ -565,8 +565,8 @@
    "entrada": 101.85,
    "stop": "97.7918",
    "objetivo2": "141.9117",
-   "fija_R": 3.81,
-   "ges_R": 3.81
+   "fija_R": 3.7,
+   "ges_R": 3.7
   },
   {
    "fecha": "2026-10-08",
@@ -575,8 +575,8 @@
    "entrada": 167.73,
    "stop": "164.5462",
    "objetivo2": "199.5995",
-   "fija_R": 2.56,
-   "ges_R": 2.56
+   "fija_R": 3.16,
+   "ges_R": 3.16
   },
   {
    "fecha": "2026-10-09",
@@ -585,7 +585,7 @@
    "entrada": 1081.8,
    "stop": "1046.3604",
    "objetivo2": "1256.1949",
-   "fija_R": -0.58,
+   "fija_R": 0.32,
    "ges_R": 1.0
   },
   {
@@ -595,7 +595,7 @@
    "entrada": 80.41,
    "stop": "76.5031",
    "objetivo2": "110.01",
-   "fija_R": 0.03,
+   "fija_R": 0.4,
    "ges_R": 1.0
   },
   {
@@ -605,8 +605,8 @@
    "entrada": 325.66,
    "stop": "296.3754",
    "objetivo2": "462.406",
-   "fija_R": 0.89,
-   "ges_R": 0.89
+   "fija_R": 0.85,
+   "ges_R": 0.85
   },
   {
    "fecha": "2026-10-09",
@@ -615,18 +615,8 @@
    "entrada": 32.35,
    "stop": "29.0316",
    "objetivo2": "44.9943",
-   "fija_R": -0.46,
-   "ges_R": -0.46
-  },
-  {
-   "fecha": "2026-10-09",
-   "ticker": "SAP.DE",
-   "marco": "D",
-   "entrada": 190.58,
-   "stop": "179.9686",
-   "objetivo2": "236.78",
-   "fija_R": -0.66,
-   "ges_R": 1.0
+   "fija_R": -0.17,
+   "ges_R": -0.17
   },
   {
    "fecha": "2026-10-09",
@@ -635,18 +625,8 @@
    "entrada": 4.21,
    "stop": "3.9862",
    "objetivo2": "5.237",
-   "fija_R": 0.17,
+   "fija_R": -0.24,
    "ges_R": 1.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "ticker": "XLF",
-   "marco": "D",
-   "entrada": 54.86,
-   "stop": "52.639",
-   "objetivo2": "61.0372",
-   "fija_R": -0.92,
-   "ges_R": 0.84
   },
   {
    "fecha": "2026-10-13",
@@ -655,8 +635,8 @@
    "entrada": 16.42,
    "stop": "15.8549",
    "objetivo2": "22.7758",
-   "fija_R": 4.38,
-   "ges_R": 4.38
+   "fija_R": 4.25,
+   "ges_R": 4.25
   },
   {
    "fecha": "2026-10-14",
@@ -665,7 +645,7 @@
    "entrada": 279.36,
    "stop": "257.8164",
    "objetivo2": "392.4958",
-   "fija_R": 0.75,
+   "fija_R": 0.79,
    "ges_R": 1.0
   },
   {
@@ -675,8 +655,8 @@
    "entrada": 133.0,
    "stop": "114.4389",
    "objetivo2": "190.4403",
-   "fija_R": 0.23,
-   "ges_R": 0.23
+   "fija_R": 0.4,
+   "ges_R": 0.4
   },
   {
    "fecha": "2026-10-14",
@@ -685,7 +665,7 @@
    "entrada": 112.71,
    "stop": "106.9527",
    "objetivo2": "151.13",
-   "fija_R": 0.83,
+   "fija_R": 0.98,
    "ges_R": -0.19
   },
   {
@@ -695,7 +675,7 @@
    "entrada": 255.83,
    "stop": "243.6523",
    "objetivo2": "308.2055",
-   "fija_R": -0.01,
+   "fija_R": -0.24,
    "ges_R": 1.0
   },
   {
@@ -705,7 +685,7 @@
    "entrada": 381.51,
    "stop": "353.2676",
    "objetivo2": "527.1234",
-   "fija_R": -0.31,
+   "fija_R": -0.14,
    "ges_R": 0.0
   },
   {
@@ -715,18 +695,8 @@
    "entrada": 25.76,
    "stop": "24.3734",
    "objetivo2": "29.88",
-   "fija_R": 1.9,
-   "ges_R": 1.9
-  },
-  {
-   "fecha": "2026-10-16",
-   "ticker": "XLB",
-   "marco": "W",
-   "entrada": 51.03,
-   "stop": "47.3629",
-   "objetivo2": "66.1915",
-   "fija_R": -0.83,
-   "ges_R": -0.83
+   "fija_R": 1.51,
+   "ges_R": 1.51
   },
   {
    "fecha": "2026-10-20",
@@ -735,7 +705,7 @@
    "entrada": 76.94,
    "stop": "73.4579",
    "objetivo2": "106.4304",
-   "fija_R": 0.99,
+   "fija_R": 0.91,
    "ges_R": 1.0
   },
   {
@@ -745,8 +715,8 @@
    "entrada": 289.03,
    "stop": "261.041",
    "objetivo2": "410.392",
-   "fija_R": -0.64,
-   "ges_R": -0.64
+   "fija_R": -0.57,
+   "ges_R": -0.57
   },
   {
    "fecha": "2026-10-22",
@@ -755,8 +725,8 @@
    "entrada": 23.4,
    "stop": "21.5114",
    "objetivo2": "31.356",
-   "fija_R": 0.56,
-   "ges_R": 0.56
+   "fija_R": 0.59,
+   "ges_R": 0.59
   },
   {
    "fecha": "2026-10-26",
@@ -765,8 +735,8 @@
    "entrada": 648.99,
    "stop": "582.7147",
    "objetivo2": "868.77",
-   "fija_R": -0.11,
-   "ges_R": -0.11
+   "fija_R": 0.14,
+   "ges_R": 0.14
   },
   {
    "fecha": "2026-10-28",
@@ -775,18 +745,18 @@
    "entrada": 185.81,
    "stop": "174.2917",
    "objetivo2": "219.927",
-   "fija_R": 0.5,
-   "ges_R": 0.5
+   "fija_R": 0.9,
+   "ges_R": 0.9
   },
   {
    "fecha": "2026-10-29",
    "ticker": "ICE",
    "marco": "D",
-   "entrada": 166.68,
+   "entrada": 166.19,
    "stop": "152.9215",
    "objetivo2": "197.2036",
-   "fija_R": 0.64,
-   "ges_R": 0.64
+   "fija_R": 0.59,
+   "ges_R": 0.59
   },
   {
    "fecha": "2026-10-30",
@@ -795,8 +765,8 @@
    "entrada": 23.33,
    "stop": "22.2697",
    "objetivo2": "34.3488",
-   "fija_R": 2.16,
-   "ges_R": 2.16
+   "fija_R": 2.04,
+   "ges_R": 2.04
   },
   {
    "fecha": "2026-10-30",
@@ -805,7 +775,7 @@
    "entrada": 113.01,
    "stop": "109.0649",
    "objetivo2": "128.24",
-   "fija_R": 1.08,
+   "fija_R": 0.97,
    "ges_R": -0.24
   },
   {
@@ -815,7 +785,7 @@
    "entrada": 248.59,
    "stop": "225.3323",
    "objetivo2": "355.18",
-   "fija_R": 0.1,
+   "fija_R": 0.47,
    "ges_R": 0.0
   },
   {
@@ -825,7 +795,7 @@
    "entrada": 19.05,
    "stop": "18.0964",
    "objetivo2": "25.9688",
-   "fija_R": 0.89,
+   "fija_R": 0.91,
    "ges_R": 0.0
   },
   {
@@ -835,17 +805,7 @@
    "entrada": 182.34,
    "stop": "167.6099",
    "objetivo2": "220.6147",
-   "fija_R": -0.09,
-   "ges_R": 0.0
-  },
-  {
-   "fecha": "2026-11-03",
-   "ticker": "AAPL",
-   "marco": "D",
-   "entrada": 341.31,
-   "stop": "323.469",
-   "objetivo2": "403.5459",
-   "fija_R": -0.76,
+   "fija_R": 0.01,
    "ges_R": 0.0
   },
   {
@@ -855,7 +815,7 @@
    "entrada": 84.12,
    "stop": "80.4805",
    "objetivo2": "102.36",
-   "fija_R": -0.14,
+   "fija_R": 0.04,
    "ges_R": -0.25
   },
   {
@@ -865,8 +825,8 @@
    "entrada": 29.7,
    "stop": "26.5703",
    "objetivo2": "43.2587",
-   "fija_R": -0.75,
-   "ges_R": -0.75
+   "fija_R": -0.23,
+   "ges_R": -0.23
   },
   {
    "fecha": "2026-11-09",
@@ -875,8 +835,8 @@
    "entrada": 235.68,
    "stop": "218.9175",
    "objetivo2": "339.3547",
-   "fija_R": -0.66,
-   "ges_R": -0.66
+   "fija_R": 0.06,
+   "ges_R": 0.06
   },
   {
    "fecha": "2026-11-09",
@@ -885,8 +845,8 @@
    "entrada": 951.76,
    "stop": "854.3682",
    "objetivo2": "1484.3069",
-   "fija_R": -0.42,
-   "ges_R": -0.42
+   "fija_R": -0.24,
+   "ges_R": -0.24
   },
   {
    "fecha": "2026-11-09",
@@ -895,7 +855,7 @@
    "entrada": 93.75,
    "stop": "88.9517",
    "objetivo2": "146.6668",
-   "fija_R": 2.72,
+   "fija_R": 3.72,
    "ges_R": 0.0
   },
   {
@@ -905,8 +865,8 @@
    "entrada": 142.86,
    "stop": "128.4241",
    "objetivo2": "224.2791",
-   "fija_R": -0.74,
-   "ges_R": -0.74
+   "fija_R": -0.16,
+   "ges_R": -0.16
   },
   {
    "fecha": "2026-11-19",
@@ -915,7 +875,7 @@
    "entrada": 1131.0,
    "stop": "1095.7768",
    "objetivo2": "1504.8",
-   "fija_R": 0.54,
+   "fija_R": 0.04,
    "ges_R": 0.0
   },
   {
@@ -925,8 +885,8 @@
    "entrada": 186.96,
    "stop": "168.0773",
    "objetivo2": "227.5761",
-   "fija_R": -0.6,
-   "ges_R": -0.6
+   "fija_R": -0.09,
+   "ges_R": -0.09
   },
   {
    "fecha": "2026-11-23",
@@ -935,8 +895,8 @@
    "entrada": 452.25,
    "stop": "429.7759",
    "objetivo2": "564.0884",
-   "fija_R": 0.53,
-   "ges_R": 0.53
+   "fija_R": 0.88,
+   "ges_R": 0.88
   },
   {
    "fecha": "2026-11-23",
@@ -945,7 +905,7 @@
    "entrada": 103.21,
    "stop": "98.1812",
    "objetivo2": "136.1163",
-   "fija_R": 0.52,
+   "fija_R": 0.37,
    "ges_R": 1.0
   },
   {
@@ -955,7 +915,7 @@
    "entrada": 51.75,
    "stop": "50.1881",
    "objetivo2": "63.2015",
-   "fija_R": -0.28,
+   "fija_R": 0.06,
    "ges_R": 0.0
   },
   {
@@ -965,8 +925,8 @@
    "entrada": 82.61,
    "stop": "76.9806",
    "objetivo2": "115.7179",
-   "fija_R": -0.59,
-   "ges_R": -0.59
+   "fija_R": -0.6,
+   "ges_R": -0.6
   },
   {
    "fecha": "2026-11-23",
@@ -975,28 +935,8 @@
    "entrada": 105.22,
    "stop": "101.9719",
    "objetivo2": "137.7679",
-   "fija_R": 1.07,
-   "ges_R": 1.07
-  },
-  {
-   "fecha": "2026-11-23",
-   "ticker": "PYPL",
-   "marco": "D",
-   "entrada": 54.93,
-   "stop": "52.6869",
-   "objetivo2": "71.8141",
-   "fija_R": -0.84,
+   "fija_R": 1.61,
    "ges_R": 1.0
-  },
-  {
-   "fecha": "2026-11-23",
-   "ticker": "SBUX",
-   "marco": "D",
-   "entrada": 105.82,
-   "stop": "101.8912",
-   "objetivo2": "126.095",
-   "fija_R": -0.74,
-   "ges_R": 0.0
   },
   {
    "fecha": "2026-11-23",
@@ -1005,7 +945,7 @@
    "entrada": 456.24,
    "stop": "433.7487",
    "objetivo2": "575.66",
-   "fija_R": 0.19,
+   "fija_R": 1.25,
    "ges_R": 0.0
   },
   {
@@ -1015,8 +955,8 @@
    "entrada": 132.34,
    "stop": "120.6507",
    "objetivo2": "199.6",
-   "fija_R": 3.1,
-   "ges_R": 3.1
+   "fija_R": 2.93,
+   "ges_R": 2.93
   },
   {
    "fecha": "2026-11-24",
@@ -1025,8 +965,8 @@
    "entrada": 214.74,
    "stop": "200.964",
    "objetivo2": "254.2652",
-   "fija_R": -0.65,
-   "ges_R": -0.65
+   "fija_R": -0.66,
+   "ges_R": -0.66
   },
   {
    "fecha": "2026-11-24",
@@ -1035,7 +975,7 @@
    "entrada": 243.5,
    "stop": "232.0489",
    "objetivo2": "428.7908",
-   "fija_R": -0.23,
+   "fija_R": 0.89,
    "ges_R": 1.0
   },
   {
@@ -1045,7 +985,7 @@
    "entrada": 79.02,
    "stop": "72.2171",
    "objetivo2": "111.21",
-   "fija_R": -0.38,
+   "fija_R": -0.05,
    "ges_R": 0.0
   },
   {
@@ -1055,7 +995,7 @@
    "entrada": 101.8,
    "stop": "98.5276",
    "objetivo2": "132.83",
-   "fija_R": 1.33,
+   "fija_R": 1.47,
    "ges_R": 0.87
   },
   {
@@ -1065,7 +1005,7 @@
    "entrada": 146.63,
    "stop": "140.8409",
    "objetivo2": "182.1077",
-   "fija_R": -0.7,
+   "fija_R": -0.38,
    "ges_R": 0.0
   },
   {
@@ -1075,8 +1015,8 @@
    "entrada": 660.0,
    "stop": "620.387",
    "objetivo2": "800.575",
-   "fija_R": -0.51,
-   "ges_R": -0.51
+   "fija_R": -0.36,
+   "ges_R": -0.36
   },
   {
    "fecha": "2026-11-25",
@@ -1085,18 +1025,8 @@
    "entrada": 423.75,
    "stop": "398.4124",
    "objetivo2": "504.327",
-   "fija_R": -0.26,
-   "ges_R": -0.26
-  },
-  {
-   "fecha": "2026-11-25",
-   "ticker": "XLB",
-   "marco": "W",
-   "entrada": 51.75,
-   "stop": "47.699",
-   "objetivo2": "67.2797",
-   "fija_R": -0.93,
-   "ges_R": -0.93
+   "fija_R": -0.0,
+   "ges_R": -0.0
   },
   {
    "fecha": "2026-11-30",
@@ -1105,8 +1035,8 @@
    "entrada": 348.55,
    "stop": "306.6171",
    "objetivo2": "508.62",
-   "fija_R": -0.65,
-   "ges_R": -0.65
+   "fija_R": -0.18,
+   "ges_R": -0.18
   },
   {
    "fecha": "2026-11-30",
@@ -1115,8 +1045,8 @@
    "entrada": 295.01,
    "stop": "263.8033",
    "objetivo2": "425.0926",
-   "fija_R": -0.6,
-   "ges_R": -0.6
+   "fija_R": -0.39,
+   "ges_R": -0.39
   },
   {
    "fecha": "2026-12-01",
@@ -1125,8 +1055,8 @@
    "entrada": 175.5,
    "stop": "156.5229",
    "objetivo2": "269.6",
-   "fija_R": 0.6,
-   "ges_R": 0.6
+   "fija_R": 0.42,
+   "ges_R": 0.42
   },
   {
    "fecha": "2026-12-02",
@@ -1135,8 +1065,8 @@
    "entrada": 333.67,
    "stop": "301.7149",
    "objetivo2": "482.1983",
-   "fija_R": -0.46,
-   "ges_R": -0.46
+   "fija_R": -0.47,
+   "ges_R": -0.47
   },
   {
    "fecha": "2026-12-02",
@@ -1145,8 +1075,8 @@
    "entrada": 155.71,
    "stop": "141.9752",
    "objetivo2": "213.0255",
-   "fija_R": -0.64,
-   "ges_R": -0.64
+   "fija_R": 0.14,
+   "ges_R": 0.14
   },
   {
    "fecha": "2026-12-02",
@@ -1155,7 +1085,7 @@
    "entrada": 62.09,
    "stop": "60.7759",
    "objetivo2": "76.8292",
-   "fija_R": 1.01,
+   "fija_R": 0.18,
    "ges_R": 1.0
   },
   {
@@ -1165,8 +1095,8 @@
    "entrada": 536.63,
    "stop": "508.8642",
    "objetivo2": "609.65",
-   "fija_R": -0.6,
-   "ges_R": -0.6
+   "fija_R": -0.3,
+   "ges_R": -0.3
   },
   {
    "fecha": "2026-12-03",
@@ -1175,8 +1105,8 @@
    "entrada": 181.12,
    "stop": "172.6648",
    "objetivo2": "227.7256",
-   "fija_R": 1.08,
-   "ges_R": 1.08
+   "fija_R": 1.17,
+   "ges_R": 0.75
   },
   {
    "fecha": "2026-12-03",
@@ -1185,18 +1115,8 @@
    "entrada": 86.23,
    "stop": "82.8462",
    "objetivo2": "101.79",
-   "fija_R": 0.08,
-   "ges_R": 0.08
-  },
-  {
-   "fecha": "2026-12-04",
-   "ticker": "CAH",
-   "marco": "D",
-   "entrada": 272.51,
-   "stop": "261.3728",
-   "objetivo2": "333.0926",
-   "fija_R": -0.77,
-   "ges_R": -0.77
+   "fija_R": 0.12,
+   "ges_R": 0.12
   },
   {
    "fecha": "2026-12-07",
@@ -1205,8 +1125,8 @@
    "entrada": 106.82,
    "stop": "99.6423",
    "objetivo2": "130.3662",
-   "fija_R": -0.47,
-   "ges_R": -0.47
+   "fija_R": -0.44,
+   "ges_R": -0.44
   },
   {
    "fecha": "2026-12-10",
@@ -1215,8 +1135,8 @@
    "entrada": 179.08,
    "stop": "171.0316",
    "objetivo2": "232.3301",
-   "fija_R": 0.24,
-   "ges_R": 0.24
+   "fija_R": 0.43,
+   "ges_R": 0.43
   },
   {
    "fecha": "2026-12-11",
@@ -1225,8 +1145,28 @@
    "entrada": 53.41,
    "stop": "52.1695",
    "objetivo2": "60.44",
-   "fija_R": -0.15,
-   "ges_R": -0.15
+   "fija_R": -0.32,
+   "ges_R": -0.32
+  },
+  {
+   "fecha": "2026-12-15",
+   "ticker": "MDT",
+   "marco": "D",
+   "entrada": 93.65,
+   "stop": "89.0131",
+   "objetivo2": "118.3356",
+   "fija_R": -0.06,
+   "ges_R": -0.06
+  },
+  {
+   "fecha": "2026-12-15",
+   "ticker": "SOP.PA",
+   "marco": "D",
+   "entrada": 193.4,
+   "stop": "185.821",
+   "objetivo2": "242.7",
+   "fija_R": -0.45,
+   "ges_R": -0.45
   },
   {
    "fecha": "2026-12-14",
@@ -1235,8 +1175,28 @@
    "entrada": 224.36,
    "stop": "219.2312",
    "objetivo2": "292.9232",
-   "fija_R": -0.47,
-   "ges_R": -0.47
+   "fija_R": 1.91,
+   "ges_R": 1.91
+  },
+  {
+   "fecha": "2026-12-15",
+   "ticker": "ACGL",
+   "marco": "D",
+   "entrada": 98.48,
+   "stop": "98.1019",
+   "objetivo2": "120.0",
+   "fija_R": 3.25,
+   "ges_R": 0.37
+  },
+  {
+   "fecha": "2026-12-15",
+   "ticker": "CPAY",
+   "marco": "D",
+   "entrada": 429.45,
+   "stop": "425.0197",
+   "objetivo2": "583.79",
+   "fija_R": 7.46,
+   "ges_R": 7.46
   }
  ]
 }

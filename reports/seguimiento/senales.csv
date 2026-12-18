@@ -483,3 +483,28 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-15,ACGL,Arch Capital Group,sp500,D,recuperación del nivel barrido con volumen,True,98.82,98.1019,113.63,120.0,29.49,51.0,True,2,2026-11-05,False,,3
 2026-12-15,AJG,Arthur J. Gallagher & Co.,sp500,D,recuperación del nivel barrido con volumen,True,275.42,268.8645,297.22,348.7588,11.19,51.0,True,2,2026-12-07,False,,2
 2026-12-15,CPAY,Corpay,sp500,D,recuperación del nivel barrido con volumen,True,432.73,425.0197,479.53,583.79,19.59,51.0,True,2,2026-11-05,False,,3
+2026-12-17,ABBV,AbbVie,sp500,D,recuperación del nivel barrido con volumen,True,284.88,274.1083,302.98,339.032,5.03,67.1,True,4,2026-11-25,False,,1
+2026-12-17,ALL,Allstate,sp500,D,recuperación del nivel barrido con volumen,True,251.97,242.2317,279.9959,305.1559,5.46,74.3,True,4,2026-11-05,False,,2
+2026-12-17,ARES,Ares Management,sp500,D,recuperación del nivel barrido con volumen,True,125.67,120.831,141.91,152.28,5.5,56.5,True,3,2026-11-11,False,,2
+2026-12-17,ANET,Arista Networks,sp500,W,ruptura de directriz (sin R/R),False,219.67,148.4186,217.41,312.49,1.3,22.5,False,2,2026-10-09,False,,0
+2026-12-17,AVGO,Broadcom,sp500/nasdaq100,W,ruptura de directriz (sin R/R),False,389.05,268.0975,493.3195,639.1504,2.07,31.3,False,2,2026-06-05,False,,1
+2026-12-17,CVX,Chevron Corporation,sp500,D,recuperación del nivel barrido con volumen,True,196.74,189.3175,234.5324,262.9734,8.92,77.0,True,4,2026-10-30,False,,2
+2026-12-17,CB,Chubb Limited,sp500,D,recuperación del nivel barrido con volumen,True,352.82,342.7647,383.1901,403.475,5.04,62.2,True,4,2026-11-05,False,,2
+2026-12-17,DRI,Darden Restaurants,sp500,D,recuperación del nivel barrido con volumen,True,231.51,221.0163,246.83,278.2066,4.45,64.2,True,4,2026-12-04,False,,1
+2026-12-17,D,Dominion Energy,sp500,D,recuperación del nivel barrido con volumen,True,64.58,62.0073,70.4099,73.8585,3.61,55.0,True,4,2026-11-05,False,,2
+2026-12-17,ES,Eversource Energy,sp500,D,recuperación del nivel barrido con volumen,True,69.04,67.2106,72.5523,78.0682,4.94,66.7,True,4,2026-11-25,False,,2
+2026-12-17,EXR,Extra Space Storage,sp500,D,recuperación del nivel barrido con volumen + ruptura de directriz,True,155.23,149.5964,162.0348,183.1843,4.96,56.8,True,4,2026-12-07,False,,0
+2026-12-17,GE,GE Aerospace,sp500,D,recuperación del nivel barrido con volumen,True,331.85,317.5604,349.15,390.86,4.13,46.6,True,2,2026-12-11,False,,1
+2026-12-17,GM,General Motors,sp500,D,recuperación del nivel barrido con volumen,True,83.37,79.6348,93.4933,97.7271,3.84,35.2,True,2,2026-11-04,False,,2
+2026-12-17,MCD,McDonald's,sp500,D,recuperación del nivel barrido con volumen,True,279.68,273.4743,288.88,336.0688,9.09,43.0,True,1,2026-12-14,False,,2
+2026-12-17,PAYX,Paychex,sp500/nasdaq100,D,recuperación del nivel barrido con volumen,True,107.84,103.5018,122.72,131.1634,5.38,50.9,True,3,2026-11-05,False,,2
+2026-12-17,SPG,Simon Property Group,sp500,D,recuperación del nivel barrido con volumen,True,221.94,214.9718,234.9162,256.1381,4.91,63.5,True,3,2026-11-12,False,,2
+2026-12-17,SO,Southern Company,sp500,D,recuperación del nivel barrido con volumen,True,91.7,90.08,97.02,106.4434,9.1,69.0,True,3,2026-12-04,False,,1
+2026-12-17,SBUX,Starbucks,sp500/nasdaq100,D,recuperación del nivel barrido con volumen,True,102.78,99.4514,112.12,125.3945,6.79,77.0,True,4,2026-12-02,False,,2
+2026-12-17,TDY,Teledyne Technologies,sp500,D,ruptura de directriz (sin R/R),False,658.51,631.045,687.45,733.67,2.74,26.7,False,1,2026-12-03,False,,1
+2026-12-17,TYL,Tyler Technologies,sp500,D,recuperación del nivel barrido con volumen,True,400.01,381.2742,437.36,521.97,6.51,64.0,True,3,2026-12-04,False,,1
+2026-12-17,ULTA,Ulta Beauty,sp500,D,recuperación del nivel barrido con volumen + ruptura de directriz,True,620.21,589.268,687.52,789.4401,5.47,69.3,True,4,2026-12-07,False,,0
+2026-12-17,V,Visa Inc.,sp500,D,recuperación del nivel barrido con volumen + ruptura de directriz,True,423.64,410.4661,441.49,497.9591,5.64,57.2,True,3,2026-12-09,False,,0
+2026-12-17,WM,Waste Management,sp500,D,recuperación del nivel barrido con volumen,True,235.2,230.8799,248.9446,280.1474,10.4,59.0,True,3,2026-11-25,False,,3
+2026-12-16,ITX.MC,Inditex,ibex35,D,recuperación del nivel barrido con volumen,True,57.84,57.0265,60.8,67.1301,11.42,51.0,True,2,2026-11-16,False,,3
+2026-12-16,ERIC-B.ST,Ericsson,europe_tech,D,recuperación del nivel barrido con volumen,True,104.7,102.9396,110.5,122.0705,9.87,53.0,True,1,2026-10-28,False,,2
