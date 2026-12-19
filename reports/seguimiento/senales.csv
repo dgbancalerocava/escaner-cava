@@ -508,3 +508,29 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-17,WM,Waste Management,sp500,D,recuperación del nivel barrido con volumen,True,235.2,230.8799,248.9446,280.1474,10.4,59.0,True,3,2026-11-25,False,,3
 2026-12-16,ITX.MC,Inditex,ibex35,D,recuperación del nivel barrido con volumen,True,57.84,57.0265,60.8,67.1301,11.42,51.0,True,2,2026-11-16,False,,3
 2026-12-16,ERIC-B.ST,Ericsson,europe_tech,D,recuperación del nivel barrido con volumen,True,104.7,102.9396,110.5,122.0705,9.87,53.0,True,1,2026-10-28,False,,2
+2026-12-18,ABBV,AbbVie,sp500,W,recuperación del nivel barrido con volumen,True,285.17,272.1569,302.98,423.0851,10.6,51.0,True,2,2026-11-27,False,,3
+2026-12-18,ACN,Accenture,sp500,D,recuperación del nivel barrido con volumen,True,222.15,207.7945,271.76,363.0146,9.81,77.0,True,4,2026-11-05,False,,3
+2026-12-18,MO,Altria,sp500,D,ruptura de directriz,True,76.39,72.2585,80.31,90.0848,3.31,63.6,False,4,2026-12-07,False,,0
+2026-12-18,AAPL,Apple Inc.,sp500/nasdaq100,W,recuperación del nivel barrido con volumen,True,337.76,318.9398,360.83,515.9821,9.47,51.0,True,2,2026-11-13,False,,2
+2026-12-18,ADP,Automatic Data Processing,sp500/nasdaq100,D,ruptura de directriz,True,311.02,292.7785,325.2549,366.0316,3.02,62.1,False,4,2026-12-07,False,,0
+2026-12-18,BALL,Ball Corporation,sp500,D,recuperación del nivel barrido con volumen,True,62.34,61.285,69.3694,75.8062,12.76,69.0,True,3,2026-11-05,False,,3
+2026-12-18,BBY,Best Buy,sp500,D,ruptura de directriz,True,95.92,89.051,106.4444,121.2542,3.69,65.4,False,4,2026-12-07,False,,0
+2026-12-18,CCL,Carnival Corporation,sp500,D,ruptura de directriz (sin R/R),False,31.25,27.7516,31.41,36.5587,1.52,25.6,False,1,2026-11-05,False,,1
+2026-12-18,CNC,Centene Corporation,sp500,W,recuperación del nivel barrido con volumen,True,62.35,55.2034,78.08,109.65,6.62,61.0,True,2,2026-11-06,False,,1
+2026-12-18,CVX,Chevron Corporation,sp500,W,recuperación del nivel barrido con volumen,True,200.57,187.5901,234.5324,301.8809,7.81,61.0,True,2,2026-10-30,False,,1
+2026-12-18,CMG,Chipotle Mexican Grill,sp500,D,recuperación del nivel barrido con volumen + ruptura de directriz,True,35.73,33.7573,41.03,47.84,6.14,85.0,True,5,2026-12-11,False,,0
+2026-12-18,CL,Colgate-Palmolive,sp500,D,recuperación del nivel barrido con volumen,True,95.2,92.4216,101.81,111.2267,5.77,75.8,True,4,2026-11-16,False,,2
+2026-12-18,COP,ConocoPhillips,sp500,W,recuperación del nivel barrido con volumen,True,129.81,119.7488,153.2716,199.6125,6.94,61.0,True,2,2026-10-30,False,,1
+2026-12-18,CEG,Constellation Energy,sp500/nasdaq100,W,recuperación del nivel barrido con volumen (sin R/R),False,273.67,217.7126,403.1705,505.0522,4.13,31.7,True,2,2025-10-31,False,,2
+2026-12-18,GDDY,GoDaddy,sp500,D,recuperación del nivel barrido con volumen,True,101.95,97.2474,123.29,147.16,9.61,53.0,True,1,2026-11-05,False,,3
+2026-12-18,ICE,Intercontinental Exchange,sp500,D,recuperación del nivel barrido con volumen,True,176.31,171.7657,184.4019,210.4762,7.52,67.0,True,4,2026-12-09,False,,1
+2026-12-18,MCK,McKesson,sp500,D,recuperación del nivel barrido con volumen,True,1058.97,1007.1745,1120.5209,1390.5209,6.4,67.0,True,4,2026-11-05,False,,2
+2026-12-18,MCO,Moody's Corporation,sp500,W,recuperación del nivel barrido con volumen,True,471.27,442.2506,542.0676,588.6319,4.04,28.2,True,1,2026-01-16,False,,2
+2026-12-18,OMC,Omnicom Group,sp500,D,ruptura de directriz,True,86.29,83.1769,96.6,106.23,6.41,69.0,False,3,2026-12-09,False,,0
+2026-12-18,RTX,RTX Corporation,sp500,D,recuperación del nivel barrido con volumen (sin R/R),False,201.7,193.2165,209.77,225.7456,2.83,40.2,True,2,2026-12-04,False,,2
+2026-12-18,SHW,Sherwin-Williams,sp500,D,recuperación del nivel barrido con volumen,True,340.77,325.6022,370.3748,398.7031,3.82,58.1,True,3,2026-11-05,False,,2
+2026-12-18,SJM,J.M. Smucker Company (The),sp500,D,recuperación del nivel barrido con volumen,True,125.51,121.6839,138.68,146.9679,5.61,65.0,True,4,2026-12-04,False,,1
+2026-12-18,CCEP,Coca-Cola Europacific,nasdaq100,D,recuperación del nivel barrido con volumen,True,116.08,115.1014,123.02,141.0639,25.53,51.0,True,2,2026-12-09,False,,2
+2026-12-17,AENA.MC,Aena,ibex35,D,recuperación del nivel barrido con volumen,True,27.68,27.4643,29.32,32.42,21.98,51.0,True,2,2026-11-16,False,,3
+2026-12-18,XLF,Financiero EEUU,etfs,W,recuperación del nivel barrido con volumen,True,54.91,51.9738,60.04,71.2531,5.57,50.8,True,1,2026-11-06,False,,2
+2026-12-18,XLV,Salud EEUU,etfs,W,recuperación del nivel barrido con volumen,True,178.04,171.7682,192.32,241.7757,10.16,51.0,True,2,2026-11-06,True,,4
