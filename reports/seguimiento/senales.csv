@@ -534,3 +534,11 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-17,AENA.MC,Aena,ibex35,D,recuperación del nivel barrido con volumen,True,27.68,27.4643,29.32,32.42,21.98,51.0,True,2,2026-11-16,False,,3
 2026-12-18,XLF,Financiero EEUU,etfs,W,recuperación del nivel barrido con volumen,True,54.91,51.9738,60.04,71.2531,5.57,50.8,True,1,2026-11-06,False,,2
 2026-12-18,XLV,Salud EEUU,etfs,W,recuperación del nivel barrido con volumen,True,178.04,171.7682,192.32,241.7757,10.16,51.0,True,2,2026-11-06,True,,4
+2026-12-21,ED,Consolidated Edison,sp500,D,ruptura de directriz,True,114.75,112.4679,122.64,134.3497,8.59,69.0,False,3,2026-12-07,False,,0
+2026-12-21,EOG,EOG Resources,sp500,W,recuperación del nivel barrido con volumen,True,143.57,131.4891,165.93,203.0094,4.92,58.6,True,3,2026-10-30,False,,1
+2026-12-21,XOM,ExxonMobil,sp500,W,recuperación del nivel barrido con volumen,True,155.9,143.4216,187.3177,240.2733,6.76,69.0,True,3,2026-10-30,False,,1
+2026-12-21,NTAP,NetApp,sp500,W,ruptura de directriz (sin R/R),False,198.4,149.3173,240.87,325.085,2.58,33.9,False,2,2026-10-16,False,,0
+2026-12-21,PTC,PTC Inc.,sp500,D,recuperación del nivel barrido con volumen,True,196.57,195.3689,197.15,265.96,57.77,51.0,True,2,2026-12-08,False,,3
+2026-12-21,VMC,Vulcan Materials Company,sp500,D,recuperación del nivel barrido con volumen,True,279.1,272.9862,302.5525,336.3584,9.37,61.0,True,2,2026-11-05,False,,2
+2026-12-18,PUIG.MC,Puig,ibex35,D,recuperación del nivel barrido con volumen,True,21.9,21.4594,23.06,28.0,13.85,51.0,True,2,2026-12-09,False,,3
+2026-12-18,REP.MC,Repsol,ibex35,D,recuperación del nivel barrido con volumen,True,27.27,25.3297,31.52,36.7442,4.88,61.4,True,4,2026-09-28,False,,2
