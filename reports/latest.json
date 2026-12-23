@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-22",
  "estadisticas": {
   "analizados": 608,
   "SENAL": 30,
@@ -11,8 +11,8 @@
   {
    "ticker": "^GSPC",
    "nombre": "S&P 500",
-   "cierre": 7349.16015625,
-   "macd_sem": -35.87471921426459,
+   "cierre": 7318.06982421875,
+   "macd_sem": -38.35485966120268,
    "macd_men_alc": false,
    "sobre_sma200": false,
    "favorable": false,
@@ -21,8 +21,8 @@
   {
    "ticker": "^NDX",
    "nombre": "Nasdaq 100",
-   "cierre": 27897.916015625,
-   "macd_sem": -333.5141902254909,
+   "cierre": 27528.255859375,
+   "macd_sem": -363.00274969842576,
    "macd_men_alc": false,
    "sobre_sma200": false,
    "favorable": null,
@@ -112,60 +112,6 @@
    "confirmaciones": [
     "MACD mensual alcista",
     "barrida con volumen 3.4x (manos fuertes)"
-   ]
-  },
-  {
-   "ticker": "PUIG.MC",
-   "nombre": "Puig",
-   "grupo": "ibex35",
-   "marco": "D",
-   "estado": "SENAL",
-   "motivo": "trampa + recuperación del nivel barrido con volumen",
-   "fecha": "2026-12-18",
-   "cierre": 21.9,
-   "puntuacion": 51.0,
-   "techo": 23.06,
-   "fecha_techo": "2026-12-09",
-   "inicio_tramo": 16.62,
-   "minimo_correccion": 21.56,
-   "retroceso": 0.2329,
-   "ratio_tiempo": 0.0778,
-   "directriz_hoy": 22.64,
-   "directriz_manana": 22.58,
-   "nivel_barrido": 21.82,
-   "fecha_barrida": "2026-12-17",
-   "minimo_barrida": 21.56,
-   "volumen_barrida": 1.4041,
-   "entrada": 21.9,
-   "stop": 21.4594,
-   "objetivo1": 23.06,
-   "objetivo2": 28.0,
-   "rr": 13.8454,
-   "rr_obj1": 2.6329,
-   "riesgo_pct": 2.0118,
-   "acciones": 0,
-   "macd_superior": 1.3635,
-   "macd_mensual_alcista": false,
-   "rsi14": 57.522,
-   "rsi2": 54.7697,
-   "sto50": 75.5037,
-   "sto89": 80.5031,
-   "adx": 33.0093,
-   "sar": 22.9782,
-   "disparo": "recuperación del nivel barrido con volumen",
-   "dist_sma200": 23.4765,
-   "puntuacion2": null,
-   "seleccionada": false,
-   "calidad": 3,
-   "motivos_calidad": [
-    "R/R alto",
-    "corrección poco profunda",
-    "escape falso puro"
-   ],
-   "avisos": [],
-   "confirmaciones": [
-    "RSI(2) gira desde sobreventa",
-    "barrida con volumen 1.4x (manos fuertes)"
    ]
   },
   {
@@ -335,62 +281,6 @@
     "estocástico rápido cruza al alza",
     "MACD mensual alcista",
     "barrida con volumen 1.4x (manos fuertes)"
-   ]
-  },
-  {
-   "ticker": "AENA.MC",
-   "nombre": "Aena",
-   "grupo": "ibex35",
-   "marco": "D",
-   "estado": "SENAL",
-   "motivo": "trampa + recuperación del nivel barrido con volumen",
-   "fecha": "2026-12-18",
-   "cierre": 27.92,
-   "puntuacion": 46.0,
-   "techo": 29.32,
-   "fecha_techo": "2026-11-16",
-   "inicio_tramo": 24.48,
-   "minimo_correccion": 27.58,
-   "retroceso": 0.3595,
-   "ratio_tiempo": 0.5106,
-   "directriz_hoy": 28.7867,
-   "directriz_manana": 28.7644,
-   "nivel_barrido": 27.6,
-   "fecha_barrida": "2026-12-17",
-   "minimo_barrida": 27.58,
-   "volumen_barrida": 2.2174,
-   "entrada": 27.92,
-   "stop": 27.4629,
-   "objetivo1": 29.32,
-   "objetivo2": 32.42,
-   "rr": 9.8455,
-   "rr_obj1": 3.063,
-   "riesgo_pct": 1.637,
-   "acciones": 0,
-   "macd_superior": 0.7871,
-   "macd_mensual_alcista": true,
-   "rsi14": 45.4041,
-   "rsi2": 49.7638,
-   "sto50": 67.2604,
-   "sto89": 69.0083,
-   "adx": 24.875,
-   "sar": 28.7603,
-   "disparo": "recuperación del nivel barrido con volumen",
-   "dist_sma200": 7.2913,
-   "puntuacion2": null,
-   "seleccionada": false,
-   "calidad": 3,
-   "motivos_calidad": [
-    "R/R alto",
-    "corrección madura en tiempo",
-    "escape falso puro"
-   ],
-   "avisos": [
-    "recuperó el nivel el 2026-12-17"
-   ],
-   "confirmaciones": [
-    "MACD mensual alcista",
-    "barrida con volumen 2.2x (manos fuertes)"
    ]
   },
   {
@@ -612,6 +502,120 @@
    "confirmaciones": [
     "MACD mensual alcista",
     "barrida con volumen 1.5x (manos fuertes)"
+   ]
+  },
+  {
+   "ticker": "AENA.MC",
+   "nombre": "Aena",
+   "grupo": "ibex35",
+   "marco": "D",
+   "estado": "SENAL",
+   "motivo": "trampa + recuperación del nivel barrido con volumen",
+   "fecha": "2026-12-21",
+   "cierre": 28.0,
+   "puntuacion": 62.0,
+   "techo": 29.32,
+   "fecha_techo": "2026-11-16",
+   "inicio_tramo": 24.48,
+   "minimo_correccion": 27.58,
+   "retroceso": 0.3595,
+   "ratio_tiempo": 0.5319,
+   "directriz_hoy": 28.7644,
+   "directriz_manana": 28.7422,
+   "nivel_barrido": 27.6,
+   "fecha_barrida": "2026-12-17",
+   "minimo_barrida": 27.58,
+   "volumen_barrida": 2.2174,
+   "entrada": 28.0,
+   "stop": 27.4642,
+   "objetivo1": 29.32,
+   "objetivo2": 32.42,
+   "rr": 8.2487,
+   "rr_obj1": 2.4634,
+   "riesgo_pct": 1.9137,
+   "acciones": 0,
+   "macd_superior": 0.7597,
+   "macd_mensual_alcista": true,
+   "rsi14": 47.0015,
+   "rsi2": 62.2264,
+   "sto50": 67.172,
+   "sto89": 69.9725,
+   "adx": 24.2065,
+   "sar": 28.6895,
+   "disparo": "recuperación del nivel barrido con volumen",
+   "dist_sma200": 7.5289,
+   "puntuacion2": null,
+   "seleccionada": false,
+   "calidad": 2,
+   "motivos_calidad": [
+    "corrección madura en tiempo",
+    "escape falso puro"
+   ],
+   "avisos": [
+    "recuperó el nivel el 2026-12-17"
+   ],
+   "confirmaciones": [
+    "RSI(2) gira desde sobreventa",
+    "estocástico rápido cruza al alza",
+    "MACD mensual alcista",
+    "barrida con volumen 2.2x (manos fuertes)"
+   ]
+  },
+  {
+   "ticker": "UNI.MC",
+   "nombre": "Unicaja",
+   "grupo": "ibex35",
+   "marco": "D",
+   "estado": "SENAL",
+   "motivo": "trampa + recuperación del nivel barrido con volumen",
+   "fecha": "2026-12-21",
+   "cierre": 3.026,
+   "puntuacion": 62.0,
+   "techo": 3.5565,
+   "fecha_techo": "2026-09-28",
+   "inicio_tramo": 2.6629,
+   "minimo_correccion": 2.942,
+   "retroceso": 0.6877,
+   "ratio_tiempo": 0.7692,
+   "directriz_hoy": 3.3213,
+   "directriz_manana": 3.3174,
+   "nivel_barrido": 2.9961,
+   "fecha_barrida": "2026-12-16",
+   "minimo_barrida": 2.942,
+   "volumen_barrida": 1.338,
+   "entrada": 3.026,
+   "stop": 2.9249,
+   "objetivo1": 3.5565,
+   "objetivo2": 3.8355,
+   "rr": 8.0049,
+   "rr_obj1": 5.2455,
+   "riesgo_pct": 3.3421,
+   "acciones": 0,
+   "macd_superior": 0.0295,
+   "macd_mensual_alcista": true,
+   "rsi14": 38.6901,
+   "rsi2": 70.4764,
+   "sto50": 13.7675,
+   "sto89": 10.6851,
+   "adx": 27.928,
+   "sar": 3.2077,
+   "disparo": "recuperación del nivel barrido con volumen",
+   "dist_sma200": 0.242,
+   "puntuacion2": null,
+   "seleccionada": false,
+   "calidad": 2,
+   "motivos_calidad": [
+    "corrección madura en tiempo",
+    "escape falso puro"
+   ],
+   "avisos": [
+    "recuperó el nivel el 2026-12-17"
+   ],
+   "confirmaciones": [
+    "RSI(2) gira desde sobreventa",
+    "estocástico rápido cruza al alza",
+    "MACD mensual alcista",
+    "barrida con volumen 1.3x (manos fuertes)"
    ]
   },
   {
@@ -1061,63 +1065,6 @@
    ]
   },
   {
-   "ticker": "REP.MC",
-   "nombre": "Repsol",
-   "grupo": "ibex35",
-   "marco": "D",
-   "estado": "SENAL",
-   "motivo": "trampa + recuperación del nivel barrido con volumen",
-   "fecha": "2026-12-18",
-   "cierre": 27.27,
-   "puntuacion": 61.4,
-   "techo": 31.52,
-   "fecha_techo": "2026-09-28",
-   "inicio_tramo": 20.3258,
-   "minimo_correccion": 25.55,
-   "retroceso": 0.5333,
-   "ratio_tiempo": 0.8806,
-   "directriz_hoy": 31.1491,
-   "directriz_manana": 31.1429,
-   "nivel_barrido": 26.28,
-   "fecha_barrida": "2026-12-15",
-   "minimo_barrida": 25.55,
-   "volumen_barrida": 1.4334,
-   "entrada": 27.27,
-   "stop": 25.3297,
-   "objetivo1": 31.52,
-   "objetivo2": 36.7442,
-   "rr": 4.8828,
-   "rr_obj1": 2.1904,
-   "riesgo_pct": 7.1152,
-   "acciones": 0,
-   "macd_superior": 1.2014,
-   "macd_mensual_alcista": true,
-   "rsi14": 44.5573,
-   "rsi2": 89.1807,
-   "sto50": 20.5797,
-   "sto89": 19.4308,
-   "adx": 20.0286,
-   "sar": 28.6749,
-   "disparo": "recuperación del nivel barrido con volumen",
-   "dist_sma200": 7.1704,
-   "puntuacion2": null,
-   "seleccionada": false,
-   "calidad": 2,
-   "motivos_calidad": [
-    "corrección madura en tiempo",
-    "escape falso puro"
-   ],
-   "avisos": [
-    "recuperó el nivel el 2026-12-17"
-   ],
-   "confirmaciones": [
-    "RSI(2) gira desde sobreventa",
-    "estocástico rápido cruza al alza",
-    "MACD mensual alcista",
-    "barrida con volumen 1.4x (manos fuertes)"
-   ]
-  },
-  {
    "ticker": "SHW",
    "nombre": "Sherwin-Williams",
    "grupo": "sp500",
@@ -1288,45 +1235,45 @@
    ]
   },
   {
-   "ticker": "ITX.MC",
-   "nombre": "Inditex",
+   "ticker": "REP.MC",
+   "nombre": "Repsol",
    "grupo": "ibex35",
    "marco": "D",
    "estado": "SENAL",
    "motivo": "trampa + recuperación del nivel barrido con volumen",
-   "fecha": "2026-12-18",
-   "cierre": 59.16,
-   "puntuacion": 42.6,
-   "techo": 60.8,
-   "fecha_techo": "2026-11-16",
-   "inicio_tramo": 50.7499,
-   "minimo_correccion": 57.08,
-   "retroceso": 0.3701,
-   "ratio_tiempo": 0.5854,
-   "directriz_hoy": 60.1788,
-   "directriz_manana": 60.1529,
-   "nivel_barrido": 57.32,
-   "fecha_barrida": "2026-12-16",
-   "minimo_barrida": 57.3,
-   "volumen_barrida": 1.4979,
-   "entrada": 59.16,
-   "stop": 57.0205,
-   "objetivo1": 60.8,
-   "objetivo2": 67.1301,
-   "rr": 3.7252,
-   "rr_obj1": 0.7665,
-   "riesgo_pct": 3.6165,
+   "fecha": "2026-12-21",
+   "cierre": 27.9,
+   "puntuacion": 54.2,
+   "techo": 31.52,
+   "fecha_techo": "2026-09-28",
+   "inicio_tramo": 20.3258,
+   "minimo_correccion": 25.55,
+   "retroceso": 0.5333,
+   "ratio_tiempo": 0.8955,
+   "directriz_hoy": 31.1429,
+   "directriz_manana": 31.1366,
+   "nivel_barrido": 26.28,
+   "fecha_barrida": "2026-12-15",
+   "minimo_barrida": 25.55,
+   "volumen_barrida": 1.4334,
+   "entrada": 27.9,
+   "stop": 25.3331,
+   "objetivo1": 31.52,
+   "objetivo2": 36.7442,
+   "rr": 3.4455,
+   "rr_obj1": 1.4103,
+   "riesgo_pct": 9.2004,
    "acciones": 0,
-   "macd_superior": 1.5513,
+   "macd_superior": 1.0818,
    "macd_mensual_alcista": true,
-   "rsi14": 55.1559,
-   "rsi2": 86.9952,
-   "sto50": 71.977,
-   "sto89": 76.2523,
-   "adx": 15.0432,
-   "sar": 59.8335,
+   "rsi14": 49.8556,
+   "rsi2": 95.3495,
+   "sto50": 30.9565,
+   "sto89": 29.2283,
+   "adx": 19.0391,
+   "sar": 28.4249,
    "disparo": "recuperación del nivel barrido con volumen",
-   "dist_sma200": 9.1675,
+   "dist_sma200": 9.5013,
    "puntuacion2": null,
    "seleccionada": false,
    "calidad": 2,
@@ -1335,12 +1282,13 @@
     "escape falso puro"
    ],
    "avisos": [
-    "recuperó el nivel el 2026-12-16"
+    "recuperó el nivel el 2026-12-17"
    ],
    "confirmaciones": [
     "RSI(2) gira desde sobreventa",
+    "estocástico rápido cruza al alza",
     "MACD mensual alcista",
-    "barrida con volumen 1.5x (manos fuertes)"
+    "barrida con volumen 1.4x (manos fuertes)"
    ]
   },
   {
@@ -1643,7 +1591,7 @@
    "rr_obj1": 1.6698,
    "riesgo_pct": 9.4566,
    "acciones": 0,
-   "macd_superior": 10.666,
+   "macd_superior": 10.6661,
    "macd_mensual_alcista": true,
    "rsi14": 51.9453,
    "rsi2": 58.0545,
@@ -1721,6 +1669,61 @@
     "estocástico rápido cruza al alza",
     "MACD mensual alcista",
     "barrida con volumen 1.4x (manos fuertes)"
+   ]
+  },
+  {
+   "ticker": "EOG",
+   "nombre": "EOG Resources",
+   "grupo": "sp500",
+   "marco": "W",
+   "estado": "SENAL",
+   "motivo": "trampa + recuperación del nivel barrido con volumen",
+   "fecha": "2026-12-21",
+   "cierre": 143.57,
+   "puntuacion": 58.6,
+   "techo": 165.93,
+   "fecha_techo": "2026-10-30",
+   "inicio_tramo": 96.7206,
+   "minimo_correccion": 133.8,
+   "retroceso": 0.4642,
+   "ratio_tiempo": 0.0988,
+   "directriz_hoy": 150.762,
+   "directriz_manana": 148.866,
+   "nivel_barrido": 136.4321,
+   "fecha_barrida": "2026-12-18",
+   "minimo_barrida": 133.8,
+   "volumen_barrida": 1.5771,
+   "entrada": 143.57,
+   "stop": 131.4891,
+   "objetivo1": 165.93,
+   "objetivo2": 203.0094,
+   "rr": 4.9201,
+   "rr_obj1": 1.8509,
+   "riesgo_pct": 8.4146,
+   "acciones": 0,
+   "macd_superior": 10.2054,
+   "macd_mensual_alcista": true,
+   "rsi14": 49.5657,
+   "rsi2": 52.3641,
+   "sto50": 63.3394,
+   "sto89": 64.6698,
+   "adx": 22.509,
+   "sar": 161.4597,
+   "disparo": "recuperación del nivel barrido con volumen",
+   "dist_sma200": 1.3006,
+   "puntuacion2": null,
+   "seleccionada": false,
+   "calidad": 1,
+   "motivos_calidad": [
+    "escape falso puro"
+   ],
+   "avisos": [
+    "recuperó el nivel el 2026-12-18"
+   ],
+   "confirmaciones": [
+    "RSI(2) gira desde sobreventa",
+    "MACD mensual alcista",
+    "barrida con volumen 1.6x (manos fuertes)"
    ]
   },
   {
@@ -2395,7 +2398,7 @@
    "puntuacion": 36.2,
    "techo": 1095.4373,
    "fecha_techo": "2026-08-07",
-   "inicio_tramo": 480.9061,
+   "inicio_tramo": 480.9062,
    "minimo_correccion": 865.84,
    "retroceso": 0.3736,
    "ratio_tiempo": 0.2899,
@@ -2563,7 +2566,7 @@
    "nivel_barrido": 92.4862,
    "fecha_barrida": "2026-12-21",
    "minimo_barrida": 92.14,
-   "volumen_barrida": 0.7097,
+   "volumen_barrida": 0.8002,
    "entrada": 95.6069,
    "stop": 91.7399,
    "objetivo1": 100.0045,
@@ -2591,6 +2594,59 @@
    "avisos": [],
    "confirmaciones": [
     "estocástico rápido cruza al alza",
+    "MACD mensual alcista"
+   ]
+  },
+  {
+   "ticker": "SAB.MC",
+   "nombre": "Banco Sabadell",
+   "grupo": "ibex35",
+   "marco": "W",
+   "estado": "TRAMPA",
+   "motivo": "trampa hecha, falta ruptura de directriz",
+   "fecha": "2026-12-21",
+   "cierre": 3.365,
+   "puntuacion": 26.9,
+   "techo": 3.797,
+   "fecha_techo": "2026-11-13",
+   "inicio_tramo": 1.558,
+   "minimo_correccion": 3.238,
+   "retroceso": 0.2497,
+   "ratio_tiempo": 0.0723,
+   "directriz_hoy": 3.689,
+   "directriz_manana": 3.671,
+   "nivel_barrido": 3.35,
+   "fecha_barrida": "2026-12-18",
+   "minimo_barrida": 3.238,
+   "volumen_barrida": 1.2085,
+   "entrada": 3.671,
+   "stop": 3.1921,
+   "objetivo1": 3.797,
+   "objetivo2": 5.477,
+   "rr": 3.7712,
+   "rr_obj1": 0.2631,
+   "riesgo_pct": 13.0454,
+   "acciones": 0,
+   "macd_superior": 0.4749,
+   "macd_mensual_alcista": true,
+   "rsi14": 48.3142,
+   "rsi2": 30.095,
+   "sto50": 67.3748,
+   "sto89": 79.2908,
+   "adx": 25.8112,
+   "sar": 3.7663,
+   "disparo": "",
+   "dist_sma200": 2.8081,
+   "puntuacion2": null,
+   "seleccionada": false,
+   "calidad": 1,
+   "motivos_calidad": [
+    "corrección poco profunda"
+   ],
+   "avisos": [
+    "stop muy lejano (13.0 %)"
+   ],
+   "confirmaciones": [
     "MACD mensual alcista"
    ]
   },
@@ -3097,7 +3153,7 @@
    "macd_mensual_alcista": true,
    "rsi14": 52.825,
    "rsi2": 70.3092,
-   "sto50": 57.1721,
+   "sto50": 57.172,
    "sto89": 79.3975,
    "adx": 20.8613,
    "sar": 245.5582,
@@ -3130,7 +3186,7 @@
    "puntuacion": 20.8,
    "techo": 437.9941,
    "fecha_techo": "2026-10-29",
-   "inicio_tramo": 324.8531,
+   "inicio_tramo": 324.853,
    "minimo_correccion": 355.95,
    "retroceso": 0.7251,
    "ratio_tiempo": 0.5373,
@@ -3279,58 +3335,6 @@
    "confirmaciones": [
     "MACD mensual alcista"
    ]
-  },
-  {
-   "ticker": "IAG.MC",
-   "nombre": "IAG",
-   "grupo": "ibex35",
-   "marco": "W",
-   "estado": "TRAMPA",
-   "motivo": "trampa hecha, falta ruptura de directriz",
-   "fecha": "2026-12-18",
-   "cierre": 5.456,
-   "puntuacion": 1.9,
-   "techo": 5.6624,
-   "fecha_techo": "2026-06-26",
-   "inicio_tramo": 2.13,
-   "minimo_correccion": 4.6682,
-   "retroceso": 0.2815,
-   "ratio_tiempo": 0.2778,
-   "directriz_hoy": 5.637,
-   "directriz_manana": 5.6624,
-   "nivel_barrido": 4.6791,
-   "fecha_barrida": "2026-10-23",
-   "minimo_barrida": 4.6682,
-   "volumen_barrida": 0.9063,
-   "entrada": 5.6624,
-   "stop": 4.5938,
-   "objetivo1": 5.6624,
-   "objetivo2": 8.2006,
-   "rr": 2.3751,
-   "rr_obj1": 0.0,
-   "riesgo_pct": 18.8723,
-   "acciones": 0,
-   "macd_superior": 0.6004,
-   "macd_mensual_alcista": false,
-   "rsi14": 59.2121,
-   "rsi2": 47.6434,
-   "sto50": 91.3902,
-   "sto89": 95.0352,
-   "adx": 16.0742,
-   "sar": 4.8801,
-   "disparo": "",
-   "dist_sma200": 11.4307,
-   "puntuacion2": null,
-   "seleccionada": false,
-   "calidad": 1,
-   "motivos_calidad": [
-    "corrección madura en tiempo"
-   ],
-   "avisos": [
-    "R/R 2.4 < 3: no cumple, esperar mejor precio",
-    "stop muy lejano (18.9 %)"
-   ],
-   "confirmaciones": []
   },
   {
    "ticker": "WEC",
@@ -3486,57 +3490,6 @@
     "RSI(2) gira desde sobreventa",
     "estocástico rápido cruza al alza",
     "MACD mensual alcista"
-   ]
-  },
-  {
-   "ticker": "ROVI.MC",
-   "nombre": "Rovi",
-   "grupo": "ibex35",
-   "marco": "D",
-   "estado": "VIGILANCIA",
-   "motivo": "contexto alcista y corrección madura, sin trampa aún",
-   "fecha": "2026-12-18",
-   "cierre": 66.65,
-   "puntuacion": 38.3,
-   "techo": 71.5,
-   "fecha_techo": "2026-11-12",
-   "inicio_tramo": 53.1,
-   "minimo_correccion": 62.5,
-   "retroceso": 0.4891,
-   "ratio_tiempo": 0.3023,
-   "directriz_hoy": 66.404,
-   "directriz_manana": 66.775,
-   "nivel_barrido": null,
-   "fecha_barrida": "",
-   "minimo_barrida": null,
-   "volumen_barrida": null,
-   "entrada": 66.775,
-   "stop": 62.1687,
-   "objetivo1": 71.5,
-   "objetivo2": 80.9,
-   "rr": 3.0664,
-   "rr_obj1": 1.0258,
-   "riesgo_pct": 6.8983,
-   "acciones": 0,
-   "macd_superior": 0.9643,
-   "macd_mensual_alcista": false,
-   "rsi14": 60.2077,
-   "rsi2": 97.7833,
-   "sto50": 60.7433,
-   "sto89": 62.3189,
-   "adx": 14.541,
-   "sar": 63.2371,
-   "disparo": "",
-   "dist_sma200": 4.7464,
-   "puntuacion2": null,
-   "seleccionada": false,
-   "calidad": 1,
-   "motivos_calidad": [
-    "corrección madura en tiempo"
-   ],
-   "avisos": [],
-   "confirmaciones": [
-    "RSI(2) gira desde sobreventa"
    ]
   },
   {
@@ -3756,6 +3709,59 @@
    "confirmaciones": [
     "RSI(2) gira desde sobreventa",
     "MACD mensual alcista"
+   ]
+  },
+  {
+   "ticker": "ROVI.MC",
+   "nombre": "Rovi",
+   "grupo": "ibex35",
+   "marco": "D",
+   "estado": "VIGILANCIA",
+   "motivo": "contexto alcista y corrección madura, sin trampa aún",
+   "fecha": "2026-12-21",
+   "cierre": 67.75,
+   "puntuacion": 29.6,
+   "techo": 71.5,
+   "fecha_techo": "2026-11-12",
+   "inicio_tramo": 53.1,
+   "minimo_correccion": 62.5,
+   "retroceso": 0.4891,
+   "ratio_tiempo": 0.314,
+   "directriz_hoy": 66.775,
+   "directriz_manana": 67.8185,
+   "nivel_barrido": null,
+   "fecha_barrida": "",
+   "minimo_barrida": null,
+   "volumen_barrida": null,
+   "entrada": 67.8185,
+   "stop": 62.1665,
+   "objetivo1": 71.5,
+   "objetivo2": 80.9,
+   "rr": 2.3145,
+   "rr_obj1": 0.6514,
+   "riesgo_pct": 8.3341,
+   "acciones": 0,
+   "macd_superior": 1.2195,
+   "macd_mensual_alcista": false,
+   "rsi14": 64.6636,
+   "rsi2": 99.1999,
+   "sto50": 68.1765,
+   "sto89": 69.4537,
+   "adx": 15.1012,
+   "sar": 63.4598,
+   "disparo": "",
+   "dist_sma200": 6.565,
+   "puntuacion2": null,
+   "seleccionada": false,
+   "calidad": 1,
+   "motivos_calidad": [
+    "corrección madura en tiempo"
+   ],
+   "avisos": [
+    "R/R 2.3 < 3: no cumple, esperar mejor precio"
+   ],
+   "confirmaciones": [
+    "RSI(2) gira desde sobreventa"
    ]
   },
   {
@@ -4634,45 +4640,45 @@
    ]
   },
   {
-   "ticker": "LLY",
-   "nombre": "Lilly (Eli)",
-   "grupo": "sp500",
+   "ticker": "ELE.MC",
+   "nombre": "Endesa",
+   "grupo": "ibex35",
    "marco": "D",
    "estado": "VIGILANCIA",
    "motivo": "contexto alcista y corrección madura, sin trampa aún",
    "fecha": "2026-12-21",
-   "cierre": 1314.47,
-   "puntuacion": 32.9,
-   "techo": 1475.25,
-   "fecha_techo": "2026-11-16",
-   "inicio_tramo": 1106.2204,
-   "minimo_correccion": 1285.35,
-   "retroceso": 0.5146,
-   "ratio_tiempo": 0.3243,
-   "directriz_hoy": 1436.866,
-   "directriz_manana": 1435.2667,
+   "cierre": 43.42,
+   "puntuacion": 27.9,
+   "techo": 46.12,
+   "fecha_techo": "2026-11-13",
+   "inicio_tramo": 38.52,
+   "minimo_correccion": 42.25,
+   "retroceso": 0.5092,
+   "ratio_tiempo": 0.2889,
+   "directriz_hoy": 45.3553,
+   "directriz_manana": 45.3259,
    "nivel_barrido": null,
    "fecha_barrida": "",
    "minimo_barrida": null,
    "volumen_barrida": null,
-   "entrada": 1435.2667,
-   "stop": 1276.6709,
-   "objetivo1": 1475.25,
-   "objetivo2": 1654.3796,
-   "rr": 1.3816,
-   "rr_obj1": 0.2521,
-   "riesgo_pct": 11.0499,
+   "entrada": 45.3259,
+   "stop": 42.0645,
+   "objetivo1": 46.12,
+   "objetivo2": 49.85,
+   "rr": 1.3872,
+   "rr_obj1": 0.2435,
+   "riesgo_pct": 7.1955,
    "acciones": 0,
-   "macd_superior": 68.8467,
+   "macd_superior": 1.5267,
    "macd_mensual_alcista": true,
-   "rsi14": 37.9721,
-   "rsi2": 0.9254,
-   "sto50": 52.2229,
-   "sto89": 56.7605,
-   "adx": 22.5918,
-   "sar": 1424.1163,
+   "rsi14": 47.1814,
+   "rsi2": 45.9815,
+   "sto50": 37.0981,
+   "sto89": 49.3687,
+   "adx": 11.258,
+   "sar": 44.6266,
    "disparo": "",
-   "dist_sma200": 14.2325,
+   "dist_sma200": 8.9396,
    "puntuacion2": null,
    "seleccionada": false,
    "calidad": 1,
@@ -4691,38 +4697,38 @@
  "autoevaluacion_vivo": {
   "global": {
    "fija": {
-    "n": 196,
+    "n": 197,
     "acierto_pct": 5.6,
     "R_medio": -0.78,
-    "R_total": -152.0,
+    "R_total": -153.0,
     "ganancia_media_R": 4.53,
     "perdida_media_R": -1.09,
     "profit_factor": 0.25,
-    "max_drawdown_R": -151.0
+    "max_drawdown_R": -152.0
    },
    "gestionada": {
-    "n": 234,
-    "acierto_pct": 25.6,
-    "R_medio": -0.16,
-    "R_total": -38.3,
+    "n": 235,
+    "acierto_pct": 25.5,
+    "R_medio": -0.17,
+    "R_total": -39.3,
     "ganancia_media_R": 1.49,
-    "perdida_media_R": -0.73,
-    "profit_factor": 0.7,
-    "max_drawdown_R": -42.8
+    "perdida_media_R": -0.74,
+    "profit_factor": 0.69,
+    "max_drawdown_R": -43.0
    },
    "seguimiento": {
-    "n": 242,
-    "acierto_pct": 23.6,
+    "n": 243,
+    "acierto_pct": 23.5,
     "R_medio": -0.2,
-    "R_total": -47.7,
+    "R_total": -48.7,
     "ganancia_media_R": 2.25,
     "perdida_media_R": -0.95,
-    "profit_factor": 0.73,
+    "profit_factor": 0.72,
     "max_drawdown_R": -57.9
    },
-   "abiertas": 129,
+   "abiertas": 130,
    "anuladas": 7,
-   "pendientes": 7
+   "pendientes": 6
   },
   "grupos": {
    "Mercado": {
@@ -4749,15 +4755,15 @@
      "R_medio_ges": -0.83
     },
     "España": {
-     "n": 13,
-     "acierto_pct": 15.4,
-     "R_medio": -0.08,
-     "R_total": -1.0,
+     "n": 14,
+     "acierto_pct": 14.3,
+     "R_medio": -0.14,
+     "R_total": -2.0,
      "ganancia_media_R": 5.23,
      "perdida_media_R": -1.04,
-     "profit_factor": 0.91,
+     "profit_factor": 0.84,
      "max_drawdown_R": -7.4,
-     "R_medio_ges": -0.56
+     "R_medio_ges": -0.6
     },
     "Europa tech": {
      "n": 5,
@@ -4773,14 +4779,14 @@
    },
    "Marco": {
     "D": {
-     "n": 169,
+     "n": 170,
      "acierto_pct": 6.5,
      "R_medio": -0.74,
-     "R_total": -124.8,
+     "R_total": -125.8,
      "ganancia_media_R": 4.53,
-     "perdida_media_R": -1.11,
-     "profit_factor": 0.29,
-     "max_drawdown_R": -123.8,
+     "perdida_media_R": -1.1,
+     "profit_factor": 0.28,
+     "max_drawdown_R": -124.8,
      "R_medio_ges": -0.23
     },
     "W": {
@@ -4797,15 +4803,15 @@
    },
    "Disparo": {
     "recuperación del nivel barrido con volumen": {
-     "n": 118,
+     "n": 119,
      "acierto_pct": 5.9,
      "R_medio": -0.79,
-     "R_total": -93.4,
+     "R_total": -94.4,
      "ganancia_media_R": 4.71,
      "perdida_media_R": -1.14,
      "profit_factor": 0.26,
-     "max_drawdown_R": -92.4,
-     "R_medio_ges": -0.29
+     "max_drawdown_R": -93.4,
+     "R_medio_ges": -0.3
     },
     "recuperación del nivel barrido con volumen + ruptura de directriz": {
      "n": 8,
@@ -4832,14 +4838,14 @@
    },
    "Puntuación": {
     "50-69": {
-     "n": 128,
+     "n": 129,
      "acierto_pct": 3.9,
      "R_medio": -0.87,
-     "R_total": -111.3,
+     "R_total": -112.3,
      "ganancia_media_R": 5.12,
      "perdida_media_R": -1.11,
      "profit_factor": 0.19,
-     "max_drawdown_R": -110.3,
+     "max_drawdown_R": -111.3,
      "R_medio_ges": -0.36
     },
     "<50": {
@@ -4850,7 +4856,7 @@
      "ganancia_media_R": 4.04,
      "perdida_media_R": -1.05,
      "profit_factor": 0.42,
-     "max_drawdown_R": -35.6,
+     "max_drawdown_R": -33.6,
      "R_medio_ges": -0.17
     },
     "≥70": {
@@ -4867,15 +4873,15 @@
    },
    "Volumen en la trampa": {
     "con volumen": {
-     "n": 130,
-     "acierto_pct": 5.4,
+     "n": 131,
+     "acierto_pct": 5.3,
      "R_medio": -0.81,
-     "R_total": -105.6,
+     "R_total": -106.6,
      "ganancia_media_R": 4.71,
      "perdida_media_R": -1.13,
      "profit_factor": 0.24,
-     "max_drawdown_R": -104.6,
-     "R_medio_ges": -0.28
+     "max_drawdown_R": -105.6,
+     "R_medio_ges": -0.29
     },
     "sin volumen": {
      "n": 66,
@@ -4891,27 +4897,27 @@
    },
    "Año": {
     "2026": {
-     "n": 196,
+     "n": 197,
      "acierto_pct": 5.6,
      "R_medio": -0.78,
-     "R_total": -152.0,
+     "R_total": -153.0,
      "ganancia_media_R": 4.53,
      "perdida_media_R": -1.09,
      "profit_factor": 0.25,
-     "max_drawdown_R": -151.0,
+     "max_drawdown_R": -152.0,
      "R_medio_ges": -0.29
     }
    },
    "Selección diaria": {
     "resto": {
-     "n": 193,
+     "n": 194,
      "acierto_pct": 5.7,
-     "R_medio": -0.76,
-     "R_total": -147.5,
+     "R_medio": -0.77,
+     "R_total": -148.5,
      "ganancia_media_R": 4.53,
      "perdida_media_R": -1.08,
      "profit_factor": 0.25,
-     "max_drawdown_R": -146.5,
+     "max_drawdown_R": -147.5,
      "R_medio_ges": -0.28
     },
     "⭐ seleccionadas": {
@@ -4972,15 +4978,15 @@
      "R_medio_ges": -0.25
     },
     "3": {
-     "n": 28,
-     "acierto_pct": 3.6,
+     "n": 29,
+     "acierto_pct": 3.4,
      "R_medio": -0.93,
-     "R_total": -26.1,
+     "R_total": -27.1,
      "ganancia_media_R": 7.31,
-     "perdida_media_R": -1.24,
-     "profit_factor": 0.22,
-     "max_drawdown_R": -29.4,
-     "R_medio_ges": -0.24
+     "perdida_media_R": -1.23,
+     "profit_factor": 0.21,
+     "max_drawdown_R": -28.0,
+     "R_medio_ges": -0.27
     },
     "≥4 ⭐": {
      "n": 3,
@@ -5006,14 +5012,14 @@
      "max_drawdown_R": -72.3
     },
     "pasa (R/R ≥ mínimo)": {
-     "n": 196,
+     "n": 197,
      "acierto_pct": 5.6,
      "R_medio": -0.78,
-     "R_total": -152.0,
+     "R_total": -153.0,
      "ganancia_media_R": 4.53,
      "perdida_media_R": -1.09,
      "profit_factor": 0.25,
-     "max_drawdown_R": -160.6
+     "max_drawdown_R": -161.6
     }
    }
   },
@@ -5085,7 +5091,7 @@
     "entrada": 42.4,
     "stop": "41.1206",
     "objetivo2": "50.1229",
-    "fija_R": 0.95,
+    "fija_R": 0.8,
     "ges_R": 0.0
    },
    {
@@ -5315,7 +5321,7 @@
     "entrada": 4.21,
     "stop": "3.9862",
     "objetivo2": "5.237",
-    "fija_R": 0.36,
+    "fija_R": 0.85,
     "ges_R": 1.0
    },
    {
@@ -5325,8 +5331,8 @@
     "entrada": 16.42,
     "stop": "15.8549",
     "objetivo2": "22.7758",
-    "fija_R": 4.57,
-    "ges_R": 4.57
+    "fija_R": 2.21,
+    "ges_R": 2.21
    },
    {
     "fecha": "2026-10-14",
@@ -5385,8 +5391,8 @@
     "entrada": 25.76,
     "stop": "24.3734",
     "objetivo2": "29.88",
-    "fija_R": 1.56,
-    "ges_R": 1.56
+    "fija_R": 1.62,
+    "ges_R": 1.62
    },
    {
     "fecha": "2026-10-20",
@@ -5555,7 +5561,7 @@
     "entrada": 1131.0,
     "stop": "1095.7768",
     "objetivo2": "1504.8",
-    "fija_R": 0.87,
+    "fija_R": 0.89,
     "ges_R": 0.0
    },
    {
@@ -5665,7 +5671,7 @@
     "entrada": 101.8,
     "stop": "98.5276",
     "objetivo2": "132.83",
-    "fija_R": 1.68,
+    "fija_R": 1.82,
     "ges_R": 0.87
    },
    {
@@ -5725,8 +5731,8 @@
     "entrada": 175.5,
     "stop": "156.5229",
     "objetivo2": "269.6",
-    "fija_R": 0.72,
-    "ges_R": 0.72
+    "fija_R": 0.92,
+    "ges_R": 0.92
    },
    {
     "fecha": "2026-12-02",
@@ -5835,8 +5841,8 @@
     "entrada": 193.4,
     "stop": "185.821",
     "objetivo2": "242.7",
-    "fija_R": 0.9,
-    "ges_R": 0.9
+    "fija_R": 0.95,
+    "ges_R": 0.95
    },
    {
     "fecha": "2026-12-14",
@@ -6075,8 +6081,8 @@
     "entrada": 57.84,
     "stop": "57.0265",
     "objetivo2": "67.1301",
-    "fija_R": 1.62,
-    "ges_R": 1.62
+    "fija_R": 1.35,
+    "ges_R": 1.35
    },
    {
     "fecha": "2026-12-16",
@@ -6085,8 +6091,8 @@
     "entrada": 105.95,
     "stop": "102.9396",
     "objetivo2": "122.0705",
-    "fija_R": 1.1,
-    "ges_R": 1.1
+    "fija_R": 1.49,
+    "ges_R": 1.49
    },
    {
     "fecha": "2026-12-18",
@@ -6285,8 +6291,8 @@
     "entrada": 27.76,
     "stop": "27.4643",
     "objetivo2": "32.42",
-    "fija_R": 0.54,
-    "ges_R": 0.54
+    "fija_R": 0.81,
+    "ges_R": 0.81
    },
    {
     "fecha": "2026-12-18",
@@ -6307,6 +6313,16 @@
     "objetivo2": "241.7757",
     "fija_R": 0.19,
     "ges_R": 0.19
+   },
+   {
+    "fecha": "2026-12-18",
+    "ticker": "REP.MC",
+    "marco": "D",
+    "entrada": 27.32,
+    "stop": "25.3297",
+    "objetivo2": "36.7442",
+    "fija_R": 0.29,
+    "ges_R": 0.29
    }
   ]
  },
