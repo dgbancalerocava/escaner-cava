@@ -543,3 +543,8 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-18,PUIG.MC,Puig,ibex35,D,recuperación del nivel barrido con volumen,True,21.9,21.4594,23.06,28.0,13.85,51.0,True,2,2026-12-09,False,,3
 2026-12-18,REP.MC,Repsol,ibex35,D,recuperación del nivel barrido con volumen,True,27.27,25.3297,31.52,36.7442,4.88,61.4,True,4,2026-09-28,False,,2
 2026-12-21,UNI.MC,Unicaja,ibex35,D,recuperación del nivel barrido con volumen,True,3.026,2.9249,3.5565,3.8355,8.0,62.0,True,4,2026-09-28,False,,2
+2026-12-22,APA,APA Corporation,sp500,W,recuperación del nivel barrido con volumen,True,41.36,36.8661,52.96,78.117,8.18,51.0,True,2,2026-10-30,False,,1
+2026-12-22,HCA,HCA Healthcare,sp500,D,ruptura de directriz (sin R/R),False,505.84,444.516,520.6318,615.9679,1.8,22.0,False,1,2026-11-05,False,,1
+2026-12-22,IDXX,Idexx Laboratories,sp500/nasdaq100,D,ruptura de directriz,True,724.95,679.6656,734.13,917.52,4.25,50.3,False,3,2026-11-30,False,,2
+2026-12-22,NOC,Northrop Grumman,sp500,D,ruptura de directriz (sin R/R),False,577.4,517.6456,596.03,649.3479,1.2,40.0,True,3,2026-12-04,False,,1
+2026-12-22,NEXI.MI,Nexi,europe_tech,D,ruptura de directriz (sin R/R),False,4.499,4.0023,4.73,5.138,1.29,17.4,False,2,2026-11-05,False,,0
