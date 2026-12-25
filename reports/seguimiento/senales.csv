@@ -548,3 +548,9 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-22,IDXX,Idexx Laboratories,sp500/nasdaq100,D,ruptura de directriz,True,724.95,679.6656,734.13,917.52,4.25,50.3,False,3,2026-11-30,False,,2
 2026-12-22,NOC,Northrop Grumman,sp500,D,ruptura de directriz (sin R/R),False,577.4,517.6456,596.03,649.3479,1.2,40.0,True,3,2026-12-04,False,,1
 2026-12-22,NEXI.MI,Nexi,europe_tech,D,ruptura de directriz (sin R/R),False,4.499,4.0023,4.73,5.138,1.29,17.4,False,2,2026-11-05,False,,0
+2026-12-23,CPRT,Copart,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,33.83,27.4203,33.43,35.39,0.24,0.0,False,0,2026-11-27,False,,1
+2026-12-23,ECHO,EchoStar,sp500,W,ruptura de directriz (sin R/R),False,103.05,77.1103,147.25,211.95,4.2,39.0,False,1,2026-05-22,False,,1
+2026-12-23,HWM,Howmet Aerospace,sp500,W,ruptura de directriz (sin R/R),False,247.61,179.0185,309.6343,388.4134,2.05,31.3,True,2,2026-08-07,False,,1
+2026-12-23,PG,Procter & Gamble,sp500,D,ruptura de directriz,True,175.13,169.7937,178.24,208.652,6.28,59.0,False,3,2026-12-04,False,,1
+2026-12-23,PRU,Prudential Financial,sp500,W,recuperación del nivel barrido con volumen,True,110.05,101.0996,127.2708,147.1847,4.15,51.7,True,2,2026-11-06,False,,1
+2026-12-23,BBVA.MC,BBVA,ibex35,W,recuperación del nivel barrido con volumen,True,21.68,19.8935,25.1681,36.9689,8.56,59.0,True,3,2026-10-02,False,,1
