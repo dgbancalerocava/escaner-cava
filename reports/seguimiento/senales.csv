@@ -554,3 +554,11 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-23,PG,Procter & Gamble,sp500,D,ruptura de directriz,True,175.13,169.7937,178.24,208.652,6.28,59.0,False,3,2026-12-04,False,,1
 2026-12-23,PRU,Prudential Financial,sp500,W,recuperación del nivel barrido con volumen,True,110.05,101.0996,127.2708,147.1847,4.15,51.7,True,2,2026-11-06,False,,1
 2026-12-23,BBVA.MC,BBVA,ibex35,W,recuperación del nivel barrido con volumen,True,21.68,19.8935,25.1681,36.9689,8.56,59.0,True,3,2026-10-02,False,,1
+2026-12-24,CHD,Church & Dwight,sp500,D,ruptura de directriz,True,110.75,108.1174,115.5,130.2365,7.4,51.0,False,2,2026-12-07,False,,0
+2026-12-24,COP,ConocoPhillips,sp500,D,ruptura de directriz (sin R/R),False,136.24,121.1731,153.2716,173.9287,2.5,38.5,False,2,2026-10-30,False,,1
+2026-12-24,DOC,Healthpeak Properties,sp500,D,ruptura de directriz (sin R/R),False,20.99,19.33,20.9223,22.2864,0.78,24.9,False,2,2026-11-27,False,,1
+2026-12-24,HD,Home Depot (The),sp500,D,ruptura de directriz,True,332.4,325.3977,363.36,411.2522,11.26,61.0,False,2,2026-12-04,False,,2
+2026-12-24,IVZ,Invesco,sp500,W,recuperación del nivel barrido con volumen,True,28.3,25.6344,33.4058,48.6251,7.62,41.0,True,2,2026-08-28,False,,2
+2026-12-24,MET,MetLife,sp500,W,recuperación del nivel barrido con volumen,True,92.18,83.6798,106.72,129.6397,4.41,61.0,True,3,2026-11-06,False,,1
+2026-12-24,OKE,Oneok,sp500,W,ruptura de directriz (sin R/R),False,94.9,81.0726,98.7494,120.2874,1.84,25.2,False,2,2026-09-04,False,,1
+2026-12-24,PEP,PepsiCo,sp500/nasdaq100,D,ruptura de directriz (sin R/R),False,141.93,131.7264,146.6773,156.9571,1.47,33.4,True,2,2026-11-16,False,,1
