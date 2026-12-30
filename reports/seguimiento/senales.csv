@@ -566,3 +566,4 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-28,HST,Host Hotels & Resorts,sp500,W,ruptura de directriz,True,24.21,23.2736,26.21,38.7218,15.5,43.0,False,1,2026-12-11,False,,2
 2026-12-28,PKG,Packaging Corporation of America,sp500,W,recuperación del nivel barrido con volumen,True,232.74,221.8994,260.8987,320.4515,8.09,46.0,True,2,2026-11-06,False,,1
 2026-12-28,SHOP,Shopify,nasdaq100,W,ruptura de directriz (sin R/R),False,175.07,118.6425,180.88,233.87,1.04,29.2,False,3,2026-10-16,False,,0
+2026-12-28,REP.MC,Repsol,ibex35,D,ruptura de directriz (sin R/R),False,28.37,25.3631,31.3,33.53,1.72,27.6,True,3,2026-11-16,False,,1

@@ -1,12 +1,12 @@
-# Escáner método Cava · 2026-12-28
+# Escáner método Cava · 2026-12-29
 
 Analizados: 609 · Señales: 26 · Trampas: 30 · Vigilancia: 25
 
 ## Mercado
 | Índice | Cierre | MACD sem. | MACD mens. alcista | Sobre SMA200 | Filtro mercado | Estado |
 |---|---|---|---|---|---|---|
-| S&P 500 | 7.418,97 | -23,88 | no | sí | en contra | MACD del marco superior bajo cero |
-| Nasdaq 100 | 27.924,63 | -284,58 | no | no | – | MACD del marco superior bajo cero; precio bajo la media larga |
+| S&P 500 | 7.393,40 | -25,92 | no | no | en contra | MACD del marco superior bajo cero; precio bajo la media larga |
+| Nasdaq 100 | 27.755,77 | -298,05 | no | no | – | MACD del marco superior bajo cero; precio bajo la media larga |
 | IBEX 35 | 19.537,60 | 135,00 | no | sí | a favor | retroceso excesivo (105%): tendencia dañada |
 | Euro Stoxx 50 | 6.290,64 | 9,02 | no | sí | en contra | retroceso excesivo (131%): tendencia dañada |
 | DAX | 26.454,58 | 238,40 | no | sí | – | sin fuerza de tendencia (ADX máx 20) |
@@ -21,7 +21,7 @@ Analizados: 609 · Señales: 26 · Trampas: 30 · Vigilancia: 25
 | AAPL (Apple Inc.) | W | 343,76 | 343,76 | 319,27 | 7,1 | 360,83 | 515,98 | 7,0 | ★★ | corrección poco profunda; escape falso puro; MACD mensual alcista; barrida con volumen 1.6x (manos fuertes); recuperó el nivel el 2026-12-18 |
 | IDXX (Idexx Laboratories) | D | 730,10 | 730,10 | 680,15 | 6,8 | 734,13 | 917,52 | 3,8 | ★★ | corrección poco profunda; corrección madura en tiempo; estocástico rápido cruza al alza; MACD mensual alcista; la ruptura fue el 2026-12-24 |
 | PKG (Packaging Corporation of America) | W | 232,74 | 232,74 | 221,90 | 4,7 | 260,90 | 320,45 | 8,1 | ★ | escape falso puro; MACD mensual alcista; barrida con volumen 1.5x (manos fuertes) |
-| BBVA.MC (BBVA) | W | 21,81 | 21,81 | 19,89 | 8,8 | 25,17 | 36,97 | 7,9 | ★ | escape falso puro; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; barrida con volumen 1.9x (manos fuertes) |
+| BBVA.MC (BBVA) | W | 21,81 | 21,81 | 19,91 | 8,7 | 25,17 | 36,97 | 8,0 | ★ | escape falso puro; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; barrida con volumen 1.9x (manos fuertes); recuperó el nivel el 2026-12-25 |
 | IT (Gartner) | D | 174,64 | 174,64 | 161,39 | 7,6 | 237,54 | 274,88 | 7,6 | ★ | corrección madura en tiempo; estocástico rápido cruza al alza; MACD mensual alcista |
 | ABBV (AbbVie) | W | 293,21 | 293,21 | 272,44 | 7,1 | 302,98 | 423,09 | 6,3 | ★ | corrección poco profunda; MACD mensual alcista; barrida con volumen 1.5x (manos fuertes); recuperó el nivel el 2026-12-18 |
 | PG (Procter & Gamble) | D | 175,35 | 175,35 | 169,83 | 3,1 | 178,24 | 208,65 | 6,0 | ★ | corrección poco profunda; estocástico rápido cruza al alza; MACD mensual alcista; la ruptura fue el 2026-12-24 |
@@ -55,13 +55,13 @@ Analizados: 609 · Señales: 26 · Trampas: 30 · Vigilancia: 25
 | XLU (Utilities EEUU) | W | 43,63 | 44,69 | 38,36 | 14,2 | 46,68 | 53,09 | 1,3 | ★★ | corrección madura en tiempo; ETF; barrida con volumen 2.6x (manos fuertes); R/R 1.3 < 3: no cumple, esperar mejor precio; stop muy lejano (14.2 %) |
 | FAST (Fastenal) | W | 52,52 | 52,77 | 49,77 | 5,7 | 56,27 | 72,64 | 6,6 | ★ | corrección poco profunda; MACD mensual alcista |
 | APA (APA Corporation) | W | 42,40 | 42,40 | 36,92 | 12,9 | 52,96 | 78,12 | 6,5 | ★ | escape falso puro; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 1.3x (manos fuertes); recuperó el nivel el 2026-12-25; stop muy lejano (12.9 %) |
-| UNI.MC (Unicaja) | W | 3,12 | 3,35 | 2,95 | 12,1 | 3,57 | 5,47 | 5,2 | ★ | corrección poco profunda; RSI(2) gira desde sobreventa; MACD mensual alcista; stop muy lejano (12.1 %) |
+| UNI.MC (Unicaja) | W | 3,11 | 3,34 | 2,95 | 11,6 | 3,57 | 5,47 | 5,5 | ★ | corrección poco profunda; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista |
 | KO (Coca-Cola Company (The)) | D | 94,86 | 95,07 | 91,78 | 3,5 | 100,00 | 111,79 | 5,1 | ★ | corrección madura en tiempo; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista |
 | CNC (Centene Corporation) | W | 64,35 | 64,35 | 55,31 | 14,1 | 78,08 | 109,65 | 5,0 | ★ | escape falso puro; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 1.3x (manos fuertes); recuperó el nivel el 2026-12-18; stop muy lejano (14.1 %) |
 | SN (SharkNinja) | D | 248,53 | 249,59 | 227,07 | 9,0 | 269,33 | 341,72 | 4,1 | ★ | corrección madura en tiempo; RSI(2) gira desde sobreventa; MACD mensual alcista |
+| SAB.MC (Banco Sabadell) | W | 3,42 | 3,58 | 3,13 | 12,6 | 3,72 | 5,37 | 4,0 | ★ | corrección poco profunda; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; stop muy lejano (12.6 %) |
 | GRMN (Garmin) | W | 286,43 | 291,53 | 261,16 | 10,4 | 311,88 | 408,84 | 3,9 | ★ | corrección madura en tiempo; MACD mensual alcista |
 | MTD (Mettler Toledo) | D | 1.686,86 | 1.715,21 | 1.590,06 | 7,3 | 1.806,58 | 2.189,11 | 3,8 | ★ | corrección madura en tiempo; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 1.9x (manos fuertes) |
-| SAB.MC (Banco Sabadell) | W | 3,41 | 3,60 | 3,13 | 13,1 | 3,72 | 5,37 | 3,8 | ★ | corrección poco profunda; RSI(2) gira desde sobreventa; MACD mensual alcista; stop muy lejano (13.1 %) |
 | COP (ConocoPhillips) | W | 137,63 | 137,63 | 119,91 | 12,9 | 153,27 | 199,61 | 3,5 | ★ | escape falso puro; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 1.4x (manos fuertes); recuperó el nivel el 2026-12-18; stop muy lejano (12.9 %) |
 | FAST (Fastenal) | D | 52,52 | 53,03 | 50,14 | 5,4 | 56,27 | 63,08 | 3,5 | ★ | corrección madura en tiempo; estocástico rápido cruza al alza; MACD mensual alcista |
 | IQV (IQVIA) | W | 275,40 | 275,40 | 239,91 | 12,9 | 284,50 | 393,83 | 3,3 | ★ | corrección poco profunda; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; la ruptura fue el 2026-12-25; stop muy lejano (12.9 %) |
@@ -69,7 +69,7 @@ Analizados: 609 · Señales: 26 · Trampas: 30 · Vigilancia: 25
 | BDX (Becton Dickinson) | D | 213,05 | 216,41 | 199,47 | 7,8 | 221,66 | 271,84 | 3,3 | ★ | corrección madura en tiempo; estocástico rápido cruza al alza; MACD mensual alcista |
 | NUE (Nucor) | W | 278,66 | 278,66 | 232,02 | 16,7 | 287,70 | 428,79 | 3,2 | ★ | corrección poco profunda; estocástico rápido cruza al alza; MACD mensual alcista; stop muy lejano (16.7 %) |
 | RMD (ResMed) | D | 241,24 | 244,54 | 229,71 | 6,1 | 254,86 | 292,23 | 3,2 | ★ | corrección madura en tiempo |
-| AENA.MC (Aena) | D | 28,50 | 28,68 | 27,47 | 4,2 | 29,32 | 32,42 | 3,1 | ★ | corrección madura en tiempo; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 2.2x (manos fuertes) |
+| AENA.MC (Aena) | D | 28,36 | 28,65 | 27,47 | 4,1 | 29,32 | 32,42 | 3,2 | ★ | corrección madura en tiempo; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 2.2x (manos fuertes) |
 | MCK (McKesson) | D | 1.098,50 | 1.102,59 | 1.007,97 | 8,6 | 1.120,52 | 1.390,52 | 3,0 | ★ | corrección madura en tiempo; RSI(2) gira desde sobreventa; estocástico rápido cruza al alza; MACD mensual alcista; barrida con volumen 1.9x (manos fuertes) |
 | CTAS (Cintas) | D | 229,50 | 229,50 | 212,72 | 7,3 | 232,93 | 279,79 | 3,0 | ★ | corrección madura en tiempo; MACD mensual alcista; R/R 3.0 < 3: no cumple, esperar mejor precio |
 | YUM (Yum! Brands) | D | 165,72 | 170,95 | 161,19 | 5,7 | 171,65 | 199,97 | 3,0 | ★ | corrección poco profunda; estocástico rápido cruza al alza; MACD mensual alcista; R/R 3.0 < 3: no cumple, esperar mejor precio |
@@ -196,7 +196,7 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-10-05 | EXPD | D | 192.75 | 182.3425 | 229.5746 | +1.05 |
 | 2026-10-05 | FDS | D | 274.54 | 248.9829 | 376.2312 | +1.50 |
 | 2026-10-05 | MAR | W | 356.91 | 316.8172 | 528.3929 | +1.23 |
-| 2026-10-05 | ELE.MC | D | 42.4 | 41.1206 | 50.1229 | +1.63 |
+| 2026-10-05 | ELE.MC | D | 42.4 | 41.1206 | 50.1229 | +1.62 |
 | 2026-10-06 | KO | D | 86.25 | 84.824 | 103.439 | +6.03 |
 | 2026-10-06 | HST | D | 22.46 | 21.2341 | 29.3083 | +1.43 |
 | 2026-10-06 | LIN | W | 489.04 | 448.9976 | 616.5917 | +0.53 |
@@ -219,14 +219,14 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-10-09 | EVRG | W | 80.41 | 76.5031 | 110.01 | +1.05 |
 | 2026-10-09 | HLT | W | 325.66 | 296.3754 | 462.406 | +1.12 |
 | 2026-10-09 | KMI | W | 32.35 | 29.0316 | 44.9943 | +0.42 |
-| 2026-10-09 | NEXI.MI | D | 4.21 | 3.9862 | 5.237 | +1.10 |
-| 2026-10-13 | ENG.MC | W | 16.42 | 15.8549 | 22.7758 | +2.47 |
+| 2026-10-09 | NEXI.MI | D | 4.21 | 3.9862 | 5.237 | +1.15 |
+| 2026-10-13 | ENG.MC | W | 16.42 | 15.8549 | 22.7758 | +2.56 |
 | 2026-10-14 | AIZ | W | 279.36 | 257.8164 | 392.4958 | +1.22 |
 | 2026-10-14 | DG | W | 133.0 | 114.4389 | 190.4403 | +0.62 |
 | 2026-10-14 | INCY | D | 112.71 | 106.9527 | 151.13 | +0.23 |
 | 2026-10-14 | JNJ | D | 255.83 | 243.6523 | 308.2055 | +0.27 |
 | 2026-10-14 | TRV | W | 381.51 | 353.2676 | 527.1234 | +0.18 |
-| 2026-10-15 | AENA.MC | D | 25.76 | 24.3734 | 29.88 | +1.98 |
+| 2026-10-15 | AENA.MC | D | 25.76 | 24.3734 | 29.88 | +1.88 |
 | 2026-10-20 | DAL | D | 76.94 | 73.4579 | 106.4304 | +1.91 |
 | 2026-10-21 | GRMN | W | 289.03 | 261.041 | 410.392 | -0.09 |
 | 2026-10-22 | KIM | W | 23.4 | 21.5114 | 31.356 | +0.93 |
@@ -243,7 +243,7 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-11-09 | AME | W | 235.68 | 218.9175 | 339.3547 | +0.40 |
 | 2026-11-09 | PH | W | 951.76 | 854.3682 | 1484.3069 | +0.07 |
 | 2026-11-09 | CIBR | W | 93.75 | 88.9517 | 146.6668 | +5.27 |
-| 2026-11-19 | SGE.L | D | 1131.0 | 1095.7768 | 1504.8 | +0.91 |
+| 2026-11-19 | SGE.L | D | 1131.0 | 1095.7768 | 1504.8 | +1.19 |
 | 2026-11-23 | A | D | 186.96 | 168.0773 | 227.5761 | -0.11 |
 | 2026-11-23 | AMGN | D | 452.25 | 429.7759 | 564.0884 | +1.00 |
 | 2026-11-23 | EL | D | 103.21 | 98.1812 | 136.1163 | -0.18 |
@@ -254,13 +254,13 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-11-24 | MRSH | D | 214.74 | 200.964 | 254.2652 | +0.00 |
 | 2026-11-24 | NUE | W | 243.5 | 232.0489 | 428.7908 | +3.07 |
 | 2026-11-24 | SWKS | D | 79.02 | 72.2171 | 111.21 | +0.00 |
-| 2026-11-23 | HEXA-B.ST | D | 101.8 | 98.5276 | 132.83 | +2.05 |
+| 2026-11-23 | HEXA-B.ST | D | 101.8 | 98.5276 | 132.83 | +2.02 |
 | 2026-11-25 | J | D | 146.63 | 140.8409 | 182.1077 | +0.03 |
 | 2026-11-25 | MA | D | 660.0 | 620.387 | 800.575 | +0.56 |
 | 2026-11-25 | V | D | 423.75 | 398.4124 | 504.327 | +0.92 |
 | 2026-11-30 | CRL | D | 348.55 | 306.6171 | 508.62 | +0.31 |
 | 2026-11-30 | WAB | W | 295.01 | 263.8033 | 425.0926 | -0.16 |
-| 2026-12-01 | NOD.OL | W | 175.5 | 156.5229 | 269.6 | +0.93 |
+| 2026-12-01 | NOD.OL | W | 175.5 | 156.5229 | 269.6 | +0.86 |
 | 2026-12-02 | NDSN | W | 332.71 | 301.7149 | 482.1983 | -0.29 |
 | 2026-12-02 | RVTY | D | 155.71 | 141.9752 | 213.0255 | +0.17 |
 | 2026-12-02 | TSN | D | 62.09 | 60.7759 | 76.8292 | +1.51 |
@@ -270,7 +270,7 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-12-07 | ABT | D | 106.82 | 99.6423 | 130.3662 | +0.10 |
 | 2026-12-10 | UHS | D | 179.08 | 171.0316 | 232.3301 | +2.40 |
 | 2026-12-15 | MDT | D | 92.93 | 89.0131 | 118.3356 | +0.16 |
-| 2026-12-15 | SOP.PA | D | 193.4 | 185.821 | 242.7 | +1.21 |
+| 2026-12-15 | SOP.PA | D | 193.4 | 185.821 | 242.7 | +1.40 |
 | 2026-12-14 | DHR | D | 223.98 | 219.2312 | 292.9232 | +3.18 |
 | 2026-12-15 | ACGL | D | 98.48 | 98.1019 | 120.0 | +13.83 |
 | 2026-12-15 | CPAY | D | 429.45 | 425.0197 | 583.79 | +9.18 |
@@ -294,8 +294,8 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-12-17 | ULTA | D | 626.1 | 589.268 | 789.4401 | -0.60 |
 | 2026-12-17 | V | D | 425.48 | 410.4661 | 497.9591 | +1.44 |
 | 2026-12-17 | WM | D | 236.31 | 230.8799 | 280.1474 | +1.23 |
-| 2026-12-16 | ITX.MC | D | 57.84 | 57.0265 | 67.1301 | +2.29 |
-| 2026-12-16 | ERIC-B.ST | D | 105.95 | 102.9396 | 122.0705 | +2.26 |
+| 2026-12-16 | ITX.MC | D | 57.84 | 57.0265 | 67.1301 | +2.43 |
+| 2026-12-16 | ERIC-B.ST | D | 105.95 | 102.9396 | 122.0705 | +2.14 |
 | 2026-12-18 | ABBV | W | 284.02 | 272.1569 | 423.0851 | +0.77 |
 | 2026-12-18 | ACN | D | 224.4 | 207.7945 | 363.0146 | +0.18 |
 | 2026-12-18 | MO | D | 74.94 | 72.2585 | 90.0848 | +0.98 |
@@ -315,7 +315,7 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-12-18 | OMC | D | 86.93 | 83.1769 | 106.23 | +0.98 |
 | 2026-12-18 | SHW | D | 339.79 | 325.6022 | 398.7031 | +0.35 |
 | 2026-12-18 | SJM | D | 125.23 | 121.6839 | 146.9679 | +1.55 |
-| 2026-12-17 | AENA.MC | D | 27.76 | 27.4643 | 32.42 | +2.50 |
+| 2026-12-17 | AENA.MC | D | 27.76 | 27.4643 | 32.42 | +2.03 |
 | 2026-12-18 | XLF | W | 54.79 | 51.9738 | 71.2531 | +0.42 |
 | 2026-12-18 | XLV | W | 177.06 | 171.7682 | 241.7757 | +0.81 |
 | 2026-12-21 | ED | D | 115.79 | 112.4679 | 134.3497 | +0.60 |
@@ -323,8 +323,8 @@ Operaciones abiertas: 143 · pendientes de entrar: 2 · anuladas (abren bajo el 
 | 2026-12-21 | XOM | W | 158.69 | 143.4216 | 240.2733 | +0.18 |
 | 2026-12-21 | PTC | D | 196.69 | 195.3689 | 265.96 | +0.20 |
 | 2026-12-21 | VMC | D | 279.45 | 272.9862 | 336.3584 | +1.34 |
-| 2026-12-18 | REP.MC | D | 27.32 | 25.3297 | 36.7442 | +0.32 |
-| 2026-12-21 | UNI.MC | D | 3.04 | 2.9249 | 3.8355 | +0.68 |
+| 2026-12-18 | REP.MC | D | 27.32 | 25.3297 | 36.7442 | +0.53 |
+| 2026-12-21 | UNI.MC | D | 3.04 | 2.9249 | 3.8355 | +0.64 |
 | 2026-12-22 | APA | W | 41.0 | 36.8661 | 78.117 | +0.34 |
 | 2026-12-22 | IDXX | D | 726.04 | 679.6656 | 917.52 | +0.09 |
 | 2026-12-23 | PG | D | 175.16 | 169.7937 | 208.652 | +0.04 |
