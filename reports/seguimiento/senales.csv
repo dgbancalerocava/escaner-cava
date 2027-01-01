@@ -569,3 +569,5 @@ fecha,ticker,nombre,grupo,marco,disparo,pasa_filtro,entrada_ref,stop,objetivo1,o
 2026-12-28,REP.MC,Repsol,ibex35,D,ruptura de directriz (sin R/R),False,28.37,25.3631,31.3,33.53,1.72,27.6,True,3,2026-11-16,False,,1
 2026-12-29,HPQ,HP Inc.,sp500,D,ruptura de directriz (sin R/R),False,32.68,26.8068,33.9294,39.3733,1.14,8.7,False,1,2026-10-26,False,,1
 2026-12-29,TPR,"Tapestry, Inc.",sp500,W,ruptura de directriz (sin R/R),False,133.83,106.128,163.6015,219.2257,3.08,25.4,False,0,2026-08-14,False,,0
+2026-12-30,RCL,Royal Caribbean Group,sp500,D,ruptura de directriz,True,306.89,296.9831,344.1346,419.2612,11.34,61.0,False,2,2026-12-11,False,,1
+2026-12-30,SAP.DE,SAP,europe_tech,D,ruptura de directriz,True,195.5,177.117,219.65,270.37,4.07,51.4,False,2,2026-11-05,False,,0
